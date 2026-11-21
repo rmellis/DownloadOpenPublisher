@@ -1866,6 +1866,41 @@ body {
     opacity: 0.65;
 }
 
+.gecko-paused-box {
+    margin-top: 4px;
+    padding: 9px 12px;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    color: var(--text-muted);
+    cursor: default;
+    user-select: none;
+}
+
+.gecko-paused-header {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #475569;
+    margin-bottom: 3px;
+}
+
+.gecko-paused-header .btn-os-icon {
+    width: 15px;
+    height: 15px;
+    filter: grayscale(0.95);
+    opacity: 0.65;
+}
+
+.gecko-paused-sub {
+    font-size: 0.72rem;
+    line-height: 1.38;
+    color: var(--text-muted);
+    margin: 0;
+}
+
 .btn-pill {
     display: inline-flex;
     align-items: center;
