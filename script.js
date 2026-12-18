@@ -65,21 +65,46 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         mac: {
             title: 'Open Publisher V5 for macOS',
-            sub: 'Complete standalone desktop publishing suite for macOS 10.15+ (Intel &amp; Apple Silicon) &bull; Native menu bar &amp; retina canvas',
-            badge: 'Universal Binary',
-            arch: 'x86_64 / Rosetta 2',
+            sub: 'Complete standalone desktop publishing suite for macOS 10.15 Catalina through macOS 26 Tahoe+ &bull; Native Apple Silicon &amp; Intel builds',
+            badge: '3 macOS Builds · Apple Silicon & Intel',
+            arch: 'arm64 & x86_64',
             buttons: [
                 {
-                    title: 'Download Disk Image (.dmg)',
-                    desc: 'Drag-and-drop installer &bull; Native Top Menu Bar integration',
-                    url: 'https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-macos.dmg',
+                    title: 'Download Apple Silicon (.dmg) <span class="rollout-pill">M1+ &bull; 205 MB</span>',
+                    desc: 'Native arm64 for M1/M2/M3/M4+ (macOS 13+) &bull; Zero Rosetta 2, Chromium 159 &amp; Liquid Glass',
+                    url: 'https://github.com/rmellis/open-publisher/releases/download/5.29.1/openpublisher5_arm64-macos.dmg',
                     isPrimary: true,
-                    icon: '<img src="images/icon_macos_dmg.png" alt="macOS DMG" class="btn-pkg-img">'
+                    icon: '<img src="images/icon_macos_dmg.png" alt="macOS Apple Silicon DMG" class="btn-pkg-img">'
+                },
+                {
+                    title: 'Download Intel Tahoe+ (.dmg) <span class="rollout-pill">Liquid Glass &bull; 229 MB</span>',
+                    desc: 'Intel x86_64 for macOS 26 Tahoe+ (also 13 - 15) &bull; Chromium 159 &amp; refreshed 9-menu bar',
+                    url: 'https://github.com/rmellis/open-publisher/releases/download/5.29.1/openpublisher5_amd64-macos-modern.dmg',
+                    isPrimary: false,
+                    icon: '<img src="images/icon_macos_dmg.png" alt="macOS Intel Modern DMG" class="btn-pkg-img">'
+                },
+                {
+                    title: 'Download Intel Legacy (.dmg) <span class="coming-soon-pill">Catalina - Sequoia &bull; 222 MB</span>',
+                    desc: 'Pinned 5.1.4 build for Intel Macs on macOS 10.15 Catalina through 15 Sequoia',
+                    url: 'https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-macos.dmg',
+                    isPrimary: false,
+                    icon: '<img src="images/icon_macos_dmg.png" alt="macOS Legacy DMG" class="btn-pkg-img">'
                 }
             ],
             notesHtml: `
                 <div class="note-box">
-                    <strong>Architecture &amp; Compatibility:</strong> Engineered for backwards compatibility back to macOS 10.15 Catalina and earlier. Runs smoothly on Intel Macs and Apple Silicon (M1/M2/M3/M4) via Rosetta 2 translation.
+                    <strong>Detected &amp; Architecture Guide:</strong> Choose Apple Silicon (M1+) for modern ARM Macs, Intel Tahoe+ for Liquid Glass on Intel, or Legacy for macOS 10.15 Catalina - 15 Sequoia. Modern builds run on Chromium 159 with the 20px Liquid Glass border removed, rebuilt 1-click Maximize/Restore, monochrome tray icon, 9-menu bar, and ~345 MB leaner size.
+                </div>
+                <div class="note-box-warning">
+                    <svg viewBox="0 0 20 20" width="14" height="14" fill="currentColor"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+                    <div>
+                        <strong>macOS First-Launch Note (Unsigned Freeware):</strong>
+                        <ul class="mac-launch-list">
+                            <li><strong>Apple Silicon (arm64):</strong> Drag <code>OpenPublisher.app</code> to <code>/Applications</code>, then run <code>xattr -cr /Applications/OpenPublisher.app</code> once in Terminal (macOS labels ad-hoc signed <code>arm64</code> downloads as "damaged").</li>
+                            <li><strong>Intel Macs:</strong> If blocked on first launch, open <strong>System Settings -&gt; Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li>
+                            <li><strong>School / Work Macs (no Terminal):</strong> Open <code>openpublisher.app</code> in Safari and choose <strong>File -&gt; Add to Dock</strong> (or <strong>Install App</strong> in Chrome/Edge). Click <strong>Don't Allow</strong> once if prompted for Microphone.</li>
+                        </ul>
+                    </div>
                 </div>
             `
         },
@@ -155,6 +180,201 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
+    const macBuilds = {
+        arm64: {
+            key: 'arm64',
+            baseTitle: 'Download Apple Silicon (.dmg)',
+            pillDefault: 'M1+ &bull; 205 MB',
+            sizeLabel: '205 MB',
+            desc: 'Native arm64 for M1/M2/M3/M4+ (macOS 13+) &bull; Zero Rosetta 2, Chromium 159 &amp; Liquid Glass',
+            url: 'https://github.com/rmellis/open-publisher/releases/download/5.29.1/openpublisher5_arm64-macos.dmg',
+            icon: '<img src="images/icon_macos_dmg.png" alt="macOS Apple Silicon DMG" class="btn-pkg-img">'
+        },
+        'intel-modern': {
+            key: 'intel-modern',
+            baseTitle: 'Download Intel Tahoe+ (.dmg)',
+            pillDefault: 'Liquid Glass &bull; 229 MB',
+            sizeLabel: '229 MB',
+            desc: 'Intel x86_64 for macOS 26 Tahoe+ (also 13 - 15) &bull; Chromium 159 &amp; refreshed 9-menu bar',
+            url: 'https://github.com/rmellis/open-publisher/releases/download/5.29.1/openpublisher5_amd64-macos-modern.dmg',
+            icon: '<img src="images/icon_macos_dmg.png" alt="macOS Intel Modern DMG" class="btn-pkg-img">'
+        },
+        'intel-legacy': {
+            key: 'intel-legacy',
+            baseTitle: 'Download Intel Legacy (.dmg)',
+            pillDefault: 'Catalina - Sequoia &bull; 222 MB',
+            sizeLabel: '222 MB',
+            desc: 'Pinned 5.1.4 build for Intel Macs on macOS 10.15 Catalina through 15 Sequoia',
+            url: 'https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-macos.dmg',
+            icon: '<img src="images/icon_macos_dmg.png" alt="macOS Legacy DMG" class="btn-pkg-img">'
+        }
+    };
+
+    const detectWebGLRenderer = () => {
+        try {
+            const canvas = document.createElement('canvas');
+            const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+            if (!gl) return '';
+            const dbg = gl.getExtension('WEBGL_debug_renderer_info');
+            if (dbg) {
+                const unmasked = gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL);
+                if (unmasked) return String(unmasked);
+            }
+            return String(gl.getParameter(gl.RENDERER) || '');
+        } catch (err) {
+            return '';
+        }
+    };
+
+    const parseMacOsMajor = (verStr) => {
+        if (!verStr) return null;
+        const m = String(verStr).match(/^(\d+)/);
+        return m ? parseInt(m[1], 10) : null;
+    };
+
+    const buildMacProfile = (arch, osMajor, onMac) => {
+        if (!onMac) {
+            return {
+                onMac: false,
+                recommended: 'arm64',
+                badge: '3 macOS Builds · Apple Silicon & Intel',
+                arch: 'arm64 & x86_64',
+                detectedText: 'Choose Apple Silicon (M1+) for modern ARM Macs, Intel Tahoe+ for Liquid Glass on Intel, or Legacy for macOS 10.15 Catalina - 15 Sequoia.'
+            };
+        }
+        if (arch === 'arm') {
+            return {
+                onMac: true,
+                recommended: 'arm64',
+                badge: 'Recommended for Your Mac · Apple Silicon',
+                arch: 'Apple Silicon (arm64)',
+                detectedText: 'Detected Apple Silicon Mac. The native arm64 build runs with zero Rosetta 2 on macOS 13 Ventura through macOS 26 Tahoe+.'
+            };
+        }
+        if (arch === 'x86' && osMajor !== null && osMajor >= 16) {
+            return {
+                onMac: true,
+                recommended: 'intel-modern',
+                badge: 'Recommended for Your Mac · Intel Tahoe+',
+                arch: 'Intel x86_64 · macOS 26+ (Liquid Glass)',
+                detectedText: 'Detected Intel Mac on macOS Tahoe+ (Liquid Glass). Recommending the Modern Intel build on Chromium 159.'
+            };
+        }
+        if (arch === 'x86') {
+            return {
+                onMac: true,
+                recommended: 'intel-legacy',
+                badge: 'Recommended for Your Mac · Catalina - Sequoia',
+                arch: 'Intel x86_64 · macOS 10.15 - 15',
+                detectedText: 'Detected Intel Mac (macOS Catalina - Sequoia). Recommending our pinned 5.1.4 build, with the Modern Tahoe+ Intel build also available.'
+            };
+        }
+        return {
+            onMac: true,
+            recommended: 'arm64',
+            badge: '3 macOS Builds · Apple Silicon & Intel',
+            arch: 'arm64 & x86_64',
+            detectedText: 'Choose Apple Silicon (M1+) for modern ARM Macs, Intel Tahoe+ for Liquid Glass on Intel, or Legacy for macOS 10.15 Catalina - 15 Sequoia.'
+        };
+    };
+
+    const detectMacProfileSync = (onMac) => {
+        if (!onMac) return buildMacProfile(null, null, false);
+        const ua = navigator.userAgent || '';
+        let arch = null;
+        if (/arm64|aarch64/i.test(ua)) {
+            arch = 'arm';
+        } else {
+            const renderer = detectWebGLRenderer();
+            if (/Apple M\d|Apple GPU/i.test(renderer)) {
+                arch = 'arm';
+            } else if (/Intel|AMD|Radeon|NVIDIA/i.test(renderer)) {
+                arch = 'x86';
+            }
+        }
+        let osMajor = null;
+        const macVer = ua.match(/Mac OS X (\d+)[_.](\d+)/i);
+        if (macVer) {
+            const maj = parseInt(macVer[1], 10);
+            osMajor = maj >= 16 ? maj : 10;
+        }
+        return buildMacProfile(arch, osMajor, true);
+    };
+
+    const resolveMacProfileAsync = (onMac, onResolved) => {
+        if (!onMac || !(navigator.userAgentData && typeof navigator.userAgentData.getHighEntropyValues === 'function')) {
+            return;
+        }
+        navigator.userAgentData.getHighEntropyValues(['architecture', 'platformVersion']).then((hints) => {
+            if (!hints) return;
+            let arch = null;
+            if (/arm/i.test(hints.architecture || '')) {
+                arch = 'arm';
+            } else if (/x86|amd64|intel/i.test(hints.architecture || '')) {
+                arch = 'x86';
+            } else {
+                const renderer = detectWebGLRenderer();
+                if (/Apple M\d|Apple GPU/i.test(renderer)) arch = 'arm';
+                else if (/Intel|AMD|Radeon|NVIDIA/i.test(renderer)) arch = 'x86';
+            }
+            const osMajor = parseMacOsMajor(hints.platformVersion);
+            onResolved(buildMacProfile(arch, osMajor, true));
+        }).catch(() => {});
+    };
+
+    const applyMacProfile = (profile) => {
+        const orderMap = {
+            arm64: ['arm64', 'intel-modern', 'intel-legacy'],
+            'intel-modern': ['intel-modern', 'intel-legacy', 'arm64'],
+            'intel-legacy': ['intel-legacy', 'intel-modern', 'arm64']
+        };
+        const order = orderMap[profile.recommended] || orderMap.arm64;
+
+        osData.mac.badge = profile.badge;
+        osData.mac.arch = profile.arch;
+        osData.mac.buttons = order.map((key, idx) => {
+            const item = macBuilds[key];
+            const isPrimary = idx === 0;
+            const pillText = isPrimary && profile.onMac ? `Recommended &bull; ${item.sizeLabel}` : item.pillDefault;
+            const pillClass = !isPrimary && key === 'intel-legacy' ? 'coming-soon-pill' : 'rollout-pill';
+            return {
+                title: `${item.baseTitle} <span class="${pillClass}">${pillText}</span>`,
+                desc: item.desc,
+                url: item.url,
+                isPrimary: isPrimary,
+                icon: item.icon
+            };
+        });
+        osData.mac.notesHtml = `
+            <div class="note-box">
+                <strong>Detected &amp; Architecture Guide:</strong> ${profile.detectedText} Modern builds run on Chromium 159 with the 20px Liquid Glass border removed, rebuilt 1-click Maximize/Restore, monochrome tray icon, 9-menu bar, and ~345 MB leaner size.
+            </div>
+            <div class="note-box-warning">
+                <svg viewBox="0 0 20 20" width="14" height="14" fill="currentColor"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+                <div>
+                    <strong>macOS First-Launch Note (Unsigned Freeware):</strong>
+                    <ul class="mac-launch-list">
+                        <li><strong>Apple Silicon (arm64):</strong> Drag <code>OpenPublisher.app</code> to <code>/Applications</code>, then run <code>xattr -cr /Applications/OpenPublisher.app</code> once in Terminal (macOS labels ad-hoc signed <code>arm64</code> downloads as "damaged").</li>
+                        <li><strong>Intel Macs:</strong> If blocked on first launch, open <strong>System Settings -&gt; Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li>
+                        <li><strong>School / Work Macs (no Terminal):</strong> Open <code>openpublisher.app</code> in Safari and choose <strong>File -&gt; Add to Dock</strong> (or <strong>Install App</strong> in Chrome/Edge). Click <strong>Don't Allow</strong> once if prompted for Microphone.</li>
+                    </ul>
+                </div>
+            </div>
+        `;
+
+        const macCardActions = document.getElementById('mac-card-actions');
+        if (macCardActions) {
+            const classByIndex = ['btn-platform', 'btn-platform-outline', 'btn-platform-subtle'];
+            order.forEach((key, idx) => {
+                const el = macCardActions.querySelector(`[data-mac-build="${key}"]`);
+                if (el) {
+                    el.className = classByIndex[idx] || 'btn-platform-subtle';
+                    macCardActions.appendChild(el);
+                }
+            });
+        }
+    };
+
     const detectPlatform = () => {
         const ua = navigator.userAgent || navigator.platform || '';
         const platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
@@ -178,8 +398,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const panelButtonsArea = document.getElementById('panel-buttons-area');
     const panelNotesArea = document.getElementById('panel-notes-area');
     const segmentButtons = document.querySelectorAll('.segment-btn');
+    let currentOsKey = 'win';
 
     const updateHeroDownloadPanel = (osKey) => {
+        currentOsKey = osKey;
         const data = osData[osKey] || osData.win;
 
         if (panelTitle) panelTitle.textContent = data.title;
@@ -235,9 +457,16 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Auto-detect and set initial platform
+    // Auto-detect and set initial platform (plus smart macOS arch/OS recommendation)
     const userOS = detectPlatform();
+    applyMacProfile(detectMacProfileSync(userOS === 'mac'));
     updateHeroDownloadPanel(userOS);
+    resolveMacProfileAsync(userOS === 'mac', (asyncProfile) => {
+        applyMacProfile(asyncProfile);
+        if (currentOsKey === 'mac') {
+            updateHeroDownloadPanel('mac');
+        }
+    });
 
     /* ==========================================================================
        2. Showcase Window Viewport Switcher (All 7 Ribbon Tabs + Overview)

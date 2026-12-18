@@ -695,6 +695,25 @@ body {
     color: #d97706;
 }
 
+.note-box-warning code {
+    background: rgba(146, 64, 14, 0.1);
+    color: #78350f;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 0.74rem;
+    user-select: all;
+}
+
+.mac-launch-list {
+    margin: 4px 0 0 16px;
+    padding: 0;
+}
+
+.mac-launch-list li {
+    margin-bottom: 3px;
+}
+
 .terminal-note {
     display: flex;
     flex-direction: column;

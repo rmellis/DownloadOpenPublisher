@@ -32,7 +32,7 @@
       "@type": "SoftwareApplication",
       "name": "Open Publisher",
       "softwareVersion": "5",
-      "operatingSystem": "Windows 10/11, macOS 10.15+, Linux (GLIBC 2.28+), FreeBSD 13-15",
+      "operatingSystem": "Windows 10/11, macOS 10.15 - 26 Tahoe+ (Apple Silicon & Intel), Linux (GLIBC 2.28+), FreeBSD 13-15",
       "applicationCategory": "DesignApplication",
       "offers": {
         "@type": "Offer",
@@ -228,7 +228,7 @@
                     </div>
 
                     <div class="hub-footer-note">
-                        <a href="#all-downloads" class="text-link">Need a different build? Explore all 11 packages &amp; direct links &rarr;</a>
+                        <a href="#all-downloads" class="text-link">Need a different build? Explore all 13 packages &amp; direct links &rarr;</a>
                     </div>
                 </div>
 
@@ -1477,23 +1477,31 @@
                         </div>
                         <div class="card-os-info">
                             <h3>Apple macOS</h3>
-                            <span class="os-version-tag">macOS 10.15 Catalina &amp; Compatible</span>
+                            <span class="os-version-tag">macOS 10.15 Catalina - macOS 26 Tahoe+</span>
                         </div>
                     </div>
                     <div class="platform-card-img">
                         <img src="images/macos_menubar_integration.png" alt="macOS Menu Bar Integration">
                     </div>
-                    <p class="os-summary">Engineered for backward compatibility back to macOS Catalina 10.15 and earlier. Intel x86_64 binary runs smoothly on Apple Silicon machines via Rosetta 2.</p>
+                    <p class="os-summary">Native Apple Silicon (arm64) and Liquid Glass Intel builds on Chromium 159, alongside our pinned Catalina - Sequoia Intel build.</p>
                     <ul class="os-points">
-                        <li>Native top Menu Bar integration (File, Edit, Insert, View)</li>
-                        <li>Finder <code>.opub</code> document associations and metadata</li>
-                        <li>Subpixel font smoothing tuned for high-DPI Retina screens</li>
-                        <li>Native Dock export progress bar fill during PDF rendering</li>
+                        <li>Native Apple Silicon (<code>arm64</code>) with zero Rosetta 2 &amp; ~345 MB leaner bundle</li>
+                        <li>Liquid Glass ready: 20px frosted border removed &amp; rebuilt 1-click Maximize</li>
+                        <li>Refreshed 9-menu native macOS bar &amp; monochrome menu bar tray icon</li>
+                        <li>Pinned <code>5.1.4</code> Intel build retained for macOS 10.15 Catalina - 15 Sequoia</li>
                     </ul>
-                    <div class="os-dl-actions">
-                        <a href="https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-macos.dmg" class="btn-platform">
-                            <img src="images/icon_macos_dmg.png" alt="macOS DMG" class="btn-os-icon">
-                            <span>V5 Disk Image (.dmg)</span>
+                    <div class="os-dl-actions" id="mac-card-actions">
+                        <a href="https://github.com/rmellis/open-publisher/releases/download/5.29.1/openpublisher5_arm64-macos.dmg" class="btn-platform" data-mac-build="arm64">
+                            <img src="images/icon_macos_dmg.png" alt="macOS Apple Silicon DMG" class="btn-os-icon">
+                            <span>Apple Silicon (.dmg) &bull; M1+</span>
+                        </a>
+                        <a href="https://github.com/rmellis/open-publisher/releases/download/5.29.1/openpublisher5_amd64-macos-modern.dmg" class="btn-platform-outline" data-mac-build="intel-modern">
+                            <img src="images/icon_macos_dmg.png" alt="macOS Intel Tahoe DMG" class="btn-os-icon">
+                            <span>Intel Tahoe+ (.dmg) &bull; Liquid Glass</span>
+                        </a>
+                        <a href="https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-macos.dmg" class="btn-platform-subtle" data-mac-build="intel-legacy">
+                            <img src="images/icon_macos_dmg.png" alt="macOS Legacy Intel DMG" class="btn-os-icon">
+                            <span>Intel Legacy (.dmg) &bull; Catalina - Sequoia</span>
                         </a>
                     </div>
                 </div>
@@ -1901,11 +1909,25 @@
                             <td>250 MB</td>
                         </tr>
                         <tr>
-                            <td><strong>Apple macOS</strong></td>
-                            <td>macOS 10.15 Catalina &amp; compatible</td>
-                            <td>Intel x86_64 (Rosetta 2 on Apple Silicon)</td>
+                            <td><strong>Apple macOS (Apple Silicon)</strong></td>
+                            <td>macOS 13 Ventura - macOS 26 Tahoe+</td>
+                            <td>Apple Silicon (arm64 native, M1+)</td>
                             <td>4 GB</td>
-                            <td>400 MB</td>
+                            <td>350 MB (205 MB .dmg)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Apple macOS (Intel Tahoe+)</strong></td>
+                            <td>macOS 26 Tahoe+ (also 13 - 15)</td>
+                            <td>Intel x86_64 (Liquid Glass / Chromium 159)</td>
+                            <td>4 GB</td>
+                            <td>380 MB (229 MB .dmg)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Apple macOS (Intel Legacy)</strong></td>
+                            <td>macOS 10.15 Catalina - 15 Sequoia</td>
+                            <td>Intel x86_64 (Pinned 5.1.4)</td>
+                            <td>4 GB</td>
+                            <td>400 MB (222 MB .dmg)</td>
                         </tr>
                         <tr>
                             <td><strong>Linux Distributions</strong></td>
@@ -1926,11 +1948,11 @@
             </div>
         </section>
 
-        <!-- ALL 11 RELEASES DIRECTORY -->
+        <!-- ALL 13 RELEASES DIRECTORY -->
         <section class="all-downloads-section" id="all-downloads">
             <div class="section-heading">
                 <span class="section-eyebrow">Distribution Matrix</span>
-                <h2>All 11 Open Publisher V5 Releases</h2>
+                <h2>All 13 Open Publisher V5 Releases</h2>
                 <p>Direct download URLs hosted on GitHub Releases with verified official release payloads.</p>
             </div>
 
@@ -1992,11 +2014,33 @@
                         <tr>
                             <td>
                                 <div class="pkg-cell">
-                                    <img src="images/icon_macos_dmg.png" alt="macOS" class="pkg-cell-icon">
-                                    <span class="pkg-cell-name">macOS</span>
+                                    <img src="images/icon_macos_dmg.png" alt="macOS Apple Silicon" class="pkg-cell-icon">
+                                    <span class="pkg-cell-name">macOS (Apple Silicon)</span>
                                 </div>
                             </td>
-                            <td><span class="pkg-format-label">Disk Image (.dmg)</span></td>
+                            <td><span class="pkg-format-label">Apple Silicon M1+ (.dmg) &bull; 205 MB</span></td>
+                            <td><code>openpublisher5_arm64-macos.dmg</code></td>
+                            <td class="col-action"><a href="https://github.com/rmellis/open-publisher/releases/download/5.29.1/openpublisher5_arm64-macos.dmg" class="btn-table-dl">Download</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="pkg-cell">
+                                    <img src="images/icon_macos_dmg.png" alt="macOS Intel Tahoe+" class="pkg-cell-icon">
+                                    <span class="pkg-cell-name">macOS (Intel Tahoe+)</span>
+                                </div>
+                            </td>
+                            <td><span class="pkg-format-label">Intel Liquid Glass (.dmg) &bull; 229 MB</span></td>
+                            <td><code>openpublisher5_amd64-macos-modern.dmg</code></td>
+                            <td class="col-action"><a href="https://github.com/rmellis/open-publisher/releases/download/5.29.1/openpublisher5_amd64-macos-modern.dmg" class="btn-table-dl">Download</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="pkg-cell">
+                                    <img src="images/icon_macos_dmg.png" alt="macOS Intel Legacy" class="pkg-cell-icon">
+                                    <span class="pkg-cell-name">macOS (Intel Legacy)</span>
+                                </div>
+                            </td>
+                            <td><span class="pkg-format-label">Catalina - Sequoia (.dmg) &bull; 222 MB</span></td>
                             <td><code>openpublisher5_amd64-macos.dmg</code></td>
                             <td class="col-action"><a href="https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-macos.dmg" class="btn-table-dl">Download</a></td>
                         </tr>
@@ -2099,7 +2143,9 @@
                     <li><a href="https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-windows-portable.exe">Windows Portable</a></li>
                     <li><span class="footer-link-disabled" aria-disabled="true">Windows Gecko Edition (Temporarily Paused During AV Clearance)</span></li>
                     <li><a href="https://github.com/rmellis/open-publisher/releases/download/5.8.0/OpenPublisher5-i386-windowsXP.exe">Windows XP Edition (.exe)</a></li>
-                    <li><a href="https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-macos.dmg">macOS (.dmg)</a></li>
+                    <li><a href="https://github.com/rmellis/open-publisher/releases/download/5.29.1/openpublisher5_arm64-macos.dmg">macOS Apple Silicon (.dmg)</a></li>
+                    <li><a href="https://github.com/rmellis/open-publisher/releases/download/5.29.1/openpublisher5_amd64-macos-modern.dmg">macOS Intel Tahoe+ (.dmg)</a></li>
+                    <li><a href="https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-macos.dmg">macOS Legacy Catalina - Sequoia (.dmg)</a></li>
                     <li><a href="https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-linux.run">Linux Universal (.run)</a></li>
                     <li><a href="https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-freebsd.pkg">FreeBSD (.pkg)</a></li>
                 </ul>
@@ -2113,7 +2159,7 @@
                     <li><a href="#spotlights">300 DPI Print Engine</a></li>
                     <li><a href="#spotlights">4-Step Atomic Saves</a></li>
                     <li><a href="#shortcuts">Keyboard Shortcuts</a></li>
-                    <li><a href="#all-downloads">All 11 Releases Matrix</a></li>
+                    <li><a href="#all-downloads">All 13 Releases Matrix</a></li>
                 </ul>
             </div>
 
