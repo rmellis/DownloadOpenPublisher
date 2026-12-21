@@ -72,14 +72,14 @@ document.addEventListener('DOMContentLoaded', () => {
                 {
                     title: 'Download Apple Silicon (.dmg) <span class="rollout-pill">M1+ &bull; 205 MB</span>',
                     desc: 'Native arm64 for M1/M2/M3/M4+ (macOS 13+) &bull; Zero Rosetta 2, Chromium 159 &amp; Liquid Glass',
-                    url: 'https://github.com/rmellis/open-publisher/releases/download/5.29.1/openpublisher5_arm64-macos.dmg',
+                    url: 'https://github.com/rmellis/open-publisher/releases/download/5.30.13/openpublisher5_arm64-macos.dmg',
                     isPrimary: true,
                     icon: '<img src="images/icon_macos_dmg.png" alt="macOS Apple Silicon DMG" class="btn-pkg-img">'
                 },
                 {
                     title: 'Download Intel Tahoe+ (.dmg) <span class="rollout-pill">Liquid Glass &bull; 229 MB</span>',
                     desc: 'Intel x86_64 for macOS 26 Tahoe+ (also 13 - 15) &bull; Chromium 159 &amp; refreshed 9-menu bar',
-                    url: 'https://github.com/rmellis/open-publisher/releases/download/5.29.1/openpublisher5_amd64-macos-modern.dmg',
+                    url: 'https://github.com/rmellis/open-publisher/releases/download/5.30.13/openpublisher5_amd64-macos-tahoe.dmg',
                     isPrimary: false,
                     icon: '<img src="images/icon_macos_dmg.png" alt="macOS Intel Modern DMG" class="btn-pkg-img">'
                 },
@@ -187,7 +187,7 @@ document.addEventListener('DOMContentLoaded', () => {
             pillDefault: 'M1+ &bull; 205 MB',
             sizeLabel: '205 MB',
             desc: 'Native arm64 for M1/M2/M3/M4+ (macOS 13+) &bull; Zero Rosetta 2, Chromium 159 &amp; Liquid Glass',
-            url: 'https://github.com/rmellis/open-publisher/releases/download/5.29.1/openpublisher5_arm64-macos.dmg',
+            url: 'https://github.com/rmellis/open-publisher/releases/download/5.30.13/openpublisher5_arm64-macos.dmg',
             icon: '<img src="images/icon_macos_dmg.png" alt="macOS Apple Silicon DMG" class="btn-pkg-img">'
         },
         'intel-modern': {
@@ -196,7 +196,7 @@ document.addEventListener('DOMContentLoaded', () => {
             pillDefault: 'Liquid Glass &bull; 229 MB',
             sizeLabel: '229 MB',
             desc: 'Intel x86_64 for macOS 26 Tahoe+ (also 13 - 15) &bull; Chromium 159 &amp; refreshed 9-menu bar',
-            url: 'https://github.com/rmellis/open-publisher/releases/download/5.29.1/openpublisher5_amd64-macos-modern.dmg',
+            url: 'https://github.com/rmellis/open-publisher/releases/download/5.30.13/openpublisher5_amd64-macos-tahoe.dmg',
             icon: '<img src="images/icon_macos_dmg.png" alt="macOS Intel Modern DMG" class="btn-pkg-img">'
         },
         'intel-legacy': {
