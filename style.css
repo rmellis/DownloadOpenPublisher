@@ -390,6 +390,7 @@ body {
     box-shadow: var(--shadow-xl);
     text-align: left;
     margin: 0 auto;
+    min-height: 420px;
     transition: all 0.2s ease;
 }
 
@@ -479,6 +480,7 @@ body {
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: 12px;
     margin-bottom: 18px;
+    min-height: 150px;
 }
 
 .btn-panel-primary {
@@ -861,13 +863,17 @@ body {
 .screenshot-container {
     position: relative;
     overflow: hidden;
+    aspect-ratio: 1602 / 950;
+    background: #0f172a;
 }
 
+.screenshot-container img.app-screenshot,
 .app-screenshot {
     width: 100%;
-    height: auto;
+    height: 100%;
+    aspect-ratio: 1602 / 950;
     display: block;
-    object-fit: cover;
+    object-fit: contain;
     transition: opacity 0.15s ease;
 }
 
@@ -2492,6 +2498,13 @@ body {
         justify-content: flex-start;
         overflow-x: auto;
         padding-bottom: 8px;
+    }
+    .screenshot-container {
+        aspect-ratio: auto;
+    }
+    .screenshot-container img.app-screenshot,
+    .app-screenshot {
+        height: auto;
     }
     .feature-floating-tag {
         position: static;

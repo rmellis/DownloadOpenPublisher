@@ -20,33 +20,33 @@ document.addEventListener('DOMContentLoaded', () => {
                     desc: 'Main NW.js setup &bull; Start Menu shortcuts, Explorer .opub associations',
                     url: 'https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-windows.exe',
                     isPrimary: true,
-                    icon: '<img src="images/icon_windows_installer.png" alt="Windows Installer" class="btn-pkg-img">'
+                    icon: '<img src="images/icon_windows_installer.png" alt="Windows Installer" class="btn-pkg-img" width="128" height="128">'
                 },
                 {
                     title: 'Download Standalone Portable (.exe)',
                     desc: 'Zero installation &bull; Run from USB or any directory without admin rights',
                     url: 'https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-windows-portable.exe',
                     isPrimary: false,
-                    icon: '<img src="images/icon_windows_portable.png" alt="Windows Portable" class="btn-pkg-img">'
+                    icon: '<img src="images/icon_windows_portable.png" alt="Windows Portable" class="btn-pkg-img" width="128" height="128">'
                 },
                 {
                     title: 'Gecko Edition (.exe) <span class="coming-soon-pill">Paused</span>',
                     desc: 'Temporarily paused during AV clearance &bull; Tuned Mozilla Gecko core (79 MB)',
                     disabled: true,
-                    icon: '<img src="images/icon_windows_installer.png" alt="Windows Gecko Edition" class="btn-pkg-img">'
+                    icon: '<img src="images/icon_windows_installer.png" alt="Windows Gecko Edition" class="btn-pkg-img" width="128" height="128">'
                 },
                 {
                     title: 'Gecko Portable Edition <span class="coming-soon-pill">Paused</span>',
                     desc: 'Temporarily paused during AV clearance &bull; Standalone Mozilla Gecko portable package',
                     disabled: true,
-                    icon: '<img src="images/icon_windows_portable.png" alt="Gecko Portable Edition" class="btn-pkg-img">'
+                    icon: '<img src="images/icon_windows_portable.png" alt="Gecko Portable Edition" class="btn-pkg-img" width="128" height="128">'
                 },
                 {
                     title: 'Download Windows XP Edition (.exe)',
                     desc: 'Legacy x86 standalone &bull; Chromeless Gecko engine tuned for Windows XP SP3',
                     url: 'https://github.com/rmellis/open-publisher/releases/download/5.8.0/OpenPublisher5-i386-windowsXP.exe',
                     isPrimary: false,
-                    icon: '<img src="images/icon_windows_portable.png" alt="Windows XP Edition" class="btn-pkg-img">'
+                    icon: '<img src="images/icon_windows_portable.png" alt="Windows XP Edition" class="btn-pkg-img" width="128" height="128">'
                 }
             ],
             notesHtml: `
@@ -74,21 +74,21 @@ document.addEventListener('DOMContentLoaded', () => {
                     desc: 'Native arm64 for M1/M2/M3/M4+ (macOS 13+) &bull; Zero Rosetta 2, Chromium 159 &amp; Liquid Glass',
                     url: 'https://github.com/rmellis/open-publisher/releases/download/5.30.13/openpublisher5_arm64-macos.dmg',
                     isPrimary: true,
-                    icon: '<img src="images/icon_macos_dmg.png" alt="macOS Apple Silicon DMG" class="btn-pkg-img">'
+                    icon: '<img src="images/icon_macos_dmg.png" alt="macOS Apple Silicon DMG" class="btn-pkg-img" width="256" height="256">'
                 },
                 {
                     title: 'Download Intel Tahoe+ (.dmg) <span class="rollout-pill">Liquid Glass &bull; 229 MB</span>',
                     desc: 'Intel x86_64 for macOS 26 Tahoe+ (also 13 - 15) &bull; Chromium 159 &amp; refreshed 9-menu bar',
                     url: 'https://github.com/rmellis/open-publisher/releases/download/5.30.13/openpublisher5_amd64-macos-tahoe.dmg',
                     isPrimary: false,
-                    icon: '<img src="images/icon_macos_dmg.png" alt="macOS Intel Modern DMG" class="btn-pkg-img">'
+                    icon: '<img src="images/icon_macos_dmg.png" alt="macOS Intel Modern DMG" class="btn-pkg-img" width="256" height="256">'
                 },
                 {
                     title: 'Download Intel Legacy (.dmg) <span class="coming-soon-pill">Catalina - Sequoia &bull; 222 MB</span>',
                     desc: 'Pinned 5.1.4 build for Intel Macs on macOS 10.15 Catalina through 15 Sequoia',
                     url: 'https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-macos.dmg',
                     isPrimary: false,
-                    icon: '<img src="images/icon_macos_dmg.png" alt="macOS Legacy DMG" class="btn-pkg-img">'
+                    icon: '<img src="images/icon_macos_dmg.png" alt="macOS Legacy DMG" class="btn-pkg-img" width="256" height="256">'
                 }
             ],
             notesHtml: `
@@ -119,21 +119,21 @@ document.addEventListener('DOMContentLoaded', () => {
                     desc: 'Universal portable binary &bull; Runs on all modern Linux distributions',
                     url: 'https://github.com/rmellis/open-publisher/releases/download/5.23.2/openpublisher5_amd64-linux.AppImage',
                     isPrimary: true,
-                    icon: '<img src="images/icon_linux_appimage.png" alt="Linux AppImage" class="btn-pkg-img">'
+                    icon: '<img src="images/icon_linux_appimage.png" alt="Linux AppImage" class="btn-pkg-img" width="211" height="256">'
                 },
                 {
                     title: 'Download Debian / Ubuntu (.deb)',
                     desc: 'For Debian, Ubuntu, Linux Mint, Pop!_OS, Zorin OS',
                     url: 'https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-linux.deb',
                     isPrimary: false,
-                    icon: '<img src="images/icon_linux_deb.png" alt="Debian DEB" class="btn-pkg-img">'
+                    icon: '<img src="images/icon_linux_deb.png" alt="Debian DEB" class="btn-pkg-img" width="211" height="256">'
                 },
                 {
                     title: 'Download Red Hat / Fedora (.rpm)',
                     desc: 'For Fedora, RHEL, openSUSE, CentOS, Rocky Linux',
                     url: 'https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-linux.rpm',
                     isPrimary: false,
-                    icon: '<img src="images/icon_linux_rpm.png" alt="Red Hat RPM" class="btn-pkg-img">'
+                    icon: '<img src="images/icon_linux_rpm.png" alt="Red Hat RPM" class="btn-pkg-img" width="256" height="311">'
                 },
                 {
                     title: 'Download Flatpak (.flatpak)',
@@ -188,7 +188,7 @@ document.addEventListener('DOMContentLoaded', () => {
             sizeLabel: '205 MB',
             desc: 'Native arm64 for M1/M2/M3/M4+ (macOS 13+) &bull; Zero Rosetta 2, Chromium 159 &amp; Liquid Glass',
             url: 'https://github.com/rmellis/open-publisher/releases/download/5.30.13/openpublisher5_arm64-macos.dmg',
-            icon: '<img src="images/icon_macos_dmg.png" alt="macOS Apple Silicon DMG" class="btn-pkg-img">'
+            icon: '<img src="images/icon_macos_dmg.png" alt="macOS Apple Silicon DMG" class="btn-pkg-img" width="256" height="256">'
         },
         'intel-modern': {
             key: 'intel-modern',
@@ -197,7 +197,7 @@ document.addEventListener('DOMContentLoaded', () => {
             sizeLabel: '229 MB',
             desc: 'Intel x86_64 for macOS 26 Tahoe+ (also 13 - 15) &bull; Chromium 159 &amp; refreshed 9-menu bar',
             url: 'https://github.com/rmellis/open-publisher/releases/download/5.30.13/openpublisher5_amd64-macos-tahoe.dmg',
-            icon: '<img src="images/icon_macos_dmg.png" alt="macOS Intel Modern DMG" class="btn-pkg-img">'
+            icon: '<img src="images/icon_macos_dmg.png" alt="macOS Intel Modern DMG" class="btn-pkg-img" width="256" height="256">'
         },
         'intel-legacy': {
             key: 'intel-legacy',
@@ -206,7 +206,7 @@ document.addEventListener('DOMContentLoaded', () => {
             sizeLabel: '222 MB',
             desc: 'Pinned 5.1.4 build for Intel Macs on macOS 10.15 Catalina through 15 Sequoia',
             url: 'https://github.com/rmellis/open-publisher/releases/download/5.1.4/openpublisher5_amd64-macos.dmg',
-            icon: '<img src="images/icon_macos_dmg.png" alt="macOS Legacy DMG" class="btn-pkg-img">'
+            icon: '<img src="images/icon_macos_dmg.png" alt="macOS Legacy DMG" class="btn-pkg-img" width="256" height="256">'
         }
     };
 
@@ -363,7 +363,7 @@ document.addEventListener('DOMContentLoaded', () => {
         `;
 
         const macCardActions = document.getElementById('mac-card-actions');
-        if (macCardActions) {
+        if (macCardActions && profile.onMac) {
             const classByIndex = ['btn-platform', 'btn-platform-outline', 'btn-platform-subtle'];
             order.forEach((key, idx) => {
                 const el = macCardActions.querySelector(`[data-mac-build="${key}"]`);
@@ -460,7 +460,14 @@ document.addEventListener('DOMContentLoaded', () => {
     // Auto-detect and set initial platform (plus smart macOS arch/OS recommendation)
     const userOS = detectPlatform();
     applyMacProfile(detectMacProfileSync(userOS === 'mac'));
-    updateHeroDownloadPanel(userOS);
+    const hasPrerenderedWin = Boolean(
+        panelButtonsArea &&
+        panelButtonsArea.getAttribute('data-prerendered-os') === 'win' &&
+        panelButtonsArea.children.length > 0
+    );
+    if (userOS !== 'win' || !hasPrerenderedWin) {
+        updateHeroDownloadPanel(userOS);
+    }
     resolveMacProfileAsync(userOS === 'mac', (asyncProfile) => {
         applyMacProfile(asyncProfile);
         if (currentOsKey === 'mac') {
@@ -476,7 +483,7 @@ document.addEventListener('DOMContentLoaded', () => {
             title: 'Open Publisher V5 (Desktop_Window.opub)',
             dpi: 'Hardware Accelerated',
             unit: 'Full Workspace',
-            img: 'images/hero_window_mockup.png',
+            img: 'images/hero_window_mockup.webp',
             tagIcon: '🖥️',
             tagTitle: 'Open Publisher V5 Desktop Workspace',
             tagDesc: 'Familiar, distraction-free publishing environment with responsive vector canvas, ribbon toolbars, and multi-monitor support.'
@@ -503,7 +510,7 @@ document.addEventListener('DOMContentLoaded', () => {
             title: 'Open Publisher V5 (WordArt_Gallery.opub)',
             dpi: '200 Typography Presets',
             unit: 'SVG Bezier Deformation',
-            img: 'images/tab_wordart_gallery.png',
+            img: 'images/tab_wordart_gallery.webp',
             tagIcon: '🎨',
             tagTitle: 'WordArt Headline Gallery',
             tagDesc: 'Instant access to 200 pre-styled headline graphical effects with full arch, wave, slant, and 3D gradient customization.'
@@ -539,7 +546,7 @@ document.addEventListener('DOMContentLoaded', () => {
             title: 'Open Publisher V5 (The_Dashboard.opub)',
             dpi: '250 Premium Templates',
             unit: '95% Draggable Window',
-            img: 'images/tab_the_dashboard.png',
+            img: 'images/tab_the_dashboard.webp',
             tagIcon: '🚀',
             tagTitle: 'The Startup Dashboard & Template Library',
             tagDesc: 'Instant startup access to 250 premium templates across 9 categories, 12 featured flagship layouts, page size badges (A4, Letter, Square), draggable spatial context, and Skip / Open Editor blank canvas creation.'
