@@ -224,5 +224,7 @@
   "eco.pt_t": "สนับสนุนบน Patreon",
   "eco.pt_d": "ร่วมช่วยให้ใช้งานฟรีสำหรับทุกคนตลอดไป",
   "footer.blurb_html": "OpenPublisher ฟรีและเป็นโอเพนซอร์ส 100% หากช่วยประหยัดเวลาให้คุณ ลองแวะไปกดดาวบน <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>",
-  "footer.legal_html": "เผยแพร่ภายใต้สัญญาอนุญาต GNU General Public License v2 ติดต่อ: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "เผยแพร่ภายใต้สัญญาอนุญาต GNU General Public License v2 ติดต่อ: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "โรงพิมพ์ประจำละแวกบ้าน",
+  "footer.notice_html": "<strong>คำเตือน:</strong> OpenPublisher ขึ้นชื่อเรื่องการเปลี่ยนคนธรรมดาให้กลายเป็นโรงพิมพ์ประจำละแวกบ้านแบบไม่เป็นทางการ สิ่งที่เริ่มจากใบปลิวเรียบง่ายอาจลุกลามอย่างรวดเร็วไปสู่โปสเตอร์ การ์ดเชิญ จดหมายข่าว และงานที่จริง ๆ ควรยกให้มืออาชีพทำ เมื่อข่าวแพร่สะพัดออกไป อาจไม่มีทางหวนกลับแล้ว หากเพื่อนบ้านเริ่มถือแฟลชไดรฟ์ USB มาหา แปลว่าอาจสายเกินไปแล้ว"
 }

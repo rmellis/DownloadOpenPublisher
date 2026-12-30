@@ -224,5 +224,7 @@
   "eco.pt_t": "Podpořte na Patreon",
   "eco.pt_d": "Pomozte udržet aplikaci zdarma pro všechny",
   "footer.blurb_html": "OpenPublisher je 100% zdarma a open source. Pokud vám ušetřil čas, zvažte udělení hvězdičky na <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "Licencováno pod GNU General Public License v2. Kontakt: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "Licencováno pod GNU General Public License v2. Kontakt: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "Sousedská tiskárna",
+  "footer.notice_html": "<strong>VAROVÁNÍ:</strong> O aplikaci OpenPublisher je známo, že proměňuje docela obyčejné lidi v neoficiální sousedskou tiskárnu. Co začne jako jednoduchý leták, může rychle přerůst v plakáty, pozvánky, zpravodaje a věci, které se měly opravdu raději přenechat profesionálovi. Jakmile se to rozkřikne, nemusí být cesty zpět. Pokud k vám sousedé začnou chodit s USB flash disky, může už být pozdě."
 }

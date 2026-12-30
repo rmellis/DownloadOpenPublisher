@@ -224,5 +224,7 @@
   "eco.pt_t": "Susțineți pe Patreon",
   "eco.pt_d": "Ajutați să rămână gratuit pentru toată lumea",
   "footer.blurb_html": "OpenPublisher este 100% gratuit și open-source. Dacă v-a economisit timp, luați în considerare să lăsați o stea pe <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "Licențiat sub GNU General Public License v2. Contact: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "Licențiat sub GNU General Public License v2. Contact: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "Tipografia de Cartier",
+  "footer.notice_html": "<strong>AVERTISMENT:</strong> OpenPublisher este cunoscut pentru faptul că transformă oameni complet obișnuiți în tipografia neoficială a cartierului. Ceea ce începe ca un simplu fluturaș poate escalada rapid în afișe, invitații, buletine informative și lucrări care chiar ar fi trebuit lăsate pe seama unui profesionist. Odată ce se duce vorba, s-ar putea să nu mai existe cale de întoarcere. Dacă vecinii încep să apară cu stick-uri USB, poate fi deja prea târziu."
 }

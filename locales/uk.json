@@ -224,5 +224,7 @@
   "eco.pt_t": "Підтримка на Patreon",
   "eco.pt_d": "Допоможіть зберегти проєкт безкоштовним для всіх",
   "footer.blurb_html": "OpenPublisher - на 100% безкоштовний проєкт із відкритим кодом. Якщо він заощадив вам час, поставте зірочку на <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "Ліцензовано на умовах GNU General Public License v2. Контакт: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "Ліцензовано на умовах GNU General Public License v2. Контакт: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "Сусідська друкарня",
+  "footer.notice_html": "<strong>ПОПЕРЕДЖЕННЯ:</strong> Відомо, що OpenPublisher перетворює звичайнісіньких людей на неофіційну друкарню всього району. Те, що починається з простого флаєра, може швидко перерости в постери, запрошення, інформаційні бюлетені та речі, які справді варто було б довірити професіоналу. Щойно про це піде чутка, шляху назад може вже не бути. Якщо сусіди почали приходити з USB-флешками, можливо, вже надто пізно."
 }

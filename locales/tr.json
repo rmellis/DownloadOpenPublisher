@@ -224,5 +224,7 @@
   "eco.pt_t": "Patreon'da Destekleyin",
   "eco.pt_d": "Herkes için ücretsiz kalmasına yardımcı olun",
   "footer.blurb_html": "OpenPublisher %100 ücretsiz ve açık kaynaklıdır. Size zaman kazandırdıysa <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a> üzerinde bir yıldız bırakmayı düşünebilirsiniz.",
-  "footer.legal_html": "GNU General Public License v2 kapsamında lisanslanmıştır. İletişim: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "GNU General Public License v2 kapsamında lisanslanmıştır. İletişim: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "Mahallenin Matbaası",
+  "footer.notice_html": "<strong>UYARI:</strong> OpenPublisher'ın son derece sıradan insanları mahallenin gayriresmi matbaacısına dönüştürdüğü bilinmektedir. Basit bir el ilanıyla başlayan iş, kısa sürede afişlere, davetiyelere, bültenlere ve aslında bir profesyonele bırakılması gereken işlere dönüşebilir. Bir kez duyuldu mu geri dönüşü olmayabilir. Komşular ellerinde USB belleklerle kapıya dayanmaya başladıysa artık çok geç olabilir."
 }

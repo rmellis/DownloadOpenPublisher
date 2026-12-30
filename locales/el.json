@@ -224,5 +224,7 @@
   "eco.pt_t": "Υποστήριξη στο Patreon",
   "eco.pt_d": "Βοηθήστε να παραμείνει δωρεάν για όλους",
   "footer.blurb_html": "Το OpenPublisher είναι 100% δωρεάν και ανοιχτού κώδικα. Αν σας εξοικονόμησε χρόνο, σκεφτείτε να αφήσετε ένα αστέρι στο <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "Διανέμεται υπό την άδεια GNU General Public License v2. Επικοινωνία: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "Διανέμεται υπό την άδεια GNU General Public License v2. Επικοινωνία: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "Το Τυπογραφείο της Γειτονιάς",
+  "footer.notice_html": "<strong>ΠΡΟΕΙΔΟΠΟΙΗΣΗ:</strong> Το OpenPublisher είναι γνωστό ότι μετατρέπει εντελώς συνηθισμένους ανθρώπους στο ανεπίσημο τυπογραφείο της γειτονιάς. Ό,τι ξεκινά ως ένα απλό φυλλάδιο μπορεί γρήγορα να εξελιχθεί σε αφίσες, προσκλήσεις, ενημερωτικά δελτία και έργα που ίσως έπρεπε να είχαν αφεθεί σε επαγγελματία. Μόλις διαδοθεί η φήμη, ίσως δεν υπάρχει γυρισμός. Αν οι γείτονες αρχίσουν να έρχονται με στικάκια USB, μπορεί να είναι ήδη πολύ αργά."
 }

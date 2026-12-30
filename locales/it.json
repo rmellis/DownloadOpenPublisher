@@ -224,5 +224,7 @@
   "eco.pt_t": "Sostieni su Patreon",
   "eco.pt_d": "Aiuta a mantenerlo gratuito per tutti",
   "footer.blurb_html": "OpenPublisher è gratuito al 100% e open source. Se ti ha fatto risparmiare tempo, considera di lasciare una stella su <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "Rilasciato sotto licenza GNU General Public License v2. Contatto: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "Rilasciato sotto licenza GNU General Public License v2. Contatto: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "La Tipografia di Quartiere",
+  "footer.notice_html": "<strong>ATTENZIONE:</strong> OpenPublisher è noto per trasformare persone del tutto normali nella tipografia non ufficiale del quartiere. Quello che inizia come un semplice volantino può rapidamente degenerare in locandine, inviti, newsletter e lavori che forse sarebbe stato meglio affidare a un professionista. Una volta sparsa la voce, potrebbe non esserci ritorno. Se i vicini iniziano a presentarsi con chiavette USB, potrebbe essere già troppo tardi."
 }

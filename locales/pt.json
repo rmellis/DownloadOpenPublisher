@@ -224,5 +224,7 @@
   "eco.pt_t": "Apoie no Patreon",
   "eco.pt_d": "Ajude a mantê-lo gratuito para todos",
   "footer.blurb_html": "O OpenPublisher é 100% gratuito e de código aberto. Se ele economizou seu tempo, considere deixar uma estrela no <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "Licenciado sob a GNU General Public License v2. Contato: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "Licenciado sob a GNU General Public License v2. Contato: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "A Gráfica do Bairro",
+  "footer.notice_html": "<strong>AVISO:</strong> O OpenPublisher é conhecido por transformar pessoas perfeitamente comuns na gráfica não oficial da vizinhança. O que começa como um simples panfleto pode rapidamente escalar para cartazes, convites, boletins informativos e projetos que deveriam mesmo ter ficado para um profissional. Assim que a notícia se espalha, pode não haver volta. Se os vizinhos começarem a aparecer com pens USB, talvez já seja tarde demais."
 }

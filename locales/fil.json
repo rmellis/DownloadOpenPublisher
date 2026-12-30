@@ -224,5 +224,7 @@
   "eco.pt_t": "Suportahan sa Patreon",
   "eco.pt_d": "Tumulong na panatilihin itong libre para sa lahat",
   "footer.blurb_html": "Ang OpenPublisher ay 100% libre at open source. Kung nakatipid ito ng iyong oras, pag-isipang mag-iwan ng star sa <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "Lisensyado sa ilalim ng GNU General Public License v2. Makipag-ugnayan: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "Lisensyado sa ilalim ng GNU General Public License v2. Makipag-ugnayan: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "Ang Imprentahan ng Kapitbahayan",
+  "footer.notice_html": "<strong>BABALA:</strong> Kilala ang OpenPublisher sa paggawa ng mga karaniwang tao bilang hindi opisyal na tagapag-print ng buong kapitbahayan. Ang nagsisimula bilang simpleng flyer ay mabilis na nauuwi sa mga poster, imbitasyon, newsletter, at mga bagay na dapat sana ay sa propesyonal na lang ipinagawa. Kapag kumalat na ang balita, wala nang atrasan. Kung nagsimula nang dumating ang mga kapitbahay na may dalang USB stick, baka huli na ang lahat."
 }

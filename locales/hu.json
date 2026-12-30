@@ -224,5 +224,7 @@
   "eco.pt_t": "Támogatás a Patreonon",
   "eco.pt_d": "Segítsen, hogy mindenkinek ingyenes maradjon",
   "footer.blurb_html": "Az OpenPublisher 100%-ban ingyenes és nyílt forráskódú. Ha időt takarított meg Önnek, kérjük, adjon egy csillagot a <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a> oldalon.",
-  "footer.legal_html": "A GNU General Public License v2 licenc alatt. Kapcsolat: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "A GNU General Public License v2 licenc alatt. Kapcsolat: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "A Szomszédság Nyomdája",
+  "footer.notice_html": "<strong>FIGYELMEZTETÉS:</strong> Az OpenPublisher közismerten hajlamos teljesen átlagos embereket a környék nem hivatalos nyomdájává változtatni. Ami egy egyszerű szórólappal indul, pillanatok alatt plakátokká, meghívókká, hírlevelekké és olyan munkákká nőheti ki magát, amelyeket talán mégis szakemberre kellett volna bízni. Ha egyszer híre megy, lehet, hogy nincs visszaút. Ha a szomszédok már pendrive-okkal érkeznek, talán már túl késő."
 }

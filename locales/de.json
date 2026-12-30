@@ -224,5 +224,7 @@
   "eco.pt_t": "Auf Patreon unterstützen",
   "eco.pt_d": "Helfen Sie mit, OpenPublisher für alle kostenlos zu halten",
   "footer.blurb_html": "OpenPublisher ist zu 100 % kostenlos und Open Source. Wenn es Ihnen Zeit gespart hat, geben Sie uns gerne einen Stern auf <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "Lizenziert unter der GNU General Public License v2. Kontakt: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "Lizenziert unter der GNU General Public License v2. Kontakt: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "Die Nachbarschafts-Druckerei",
+  "footer.notice_html": "<strong>WARNUNG:</strong> OpenPublisher ist dafür bekannt, völlig normale Menschen in die inoffizielle Druckerei der Nachbarschaft zu verwandeln. Was als einfacher Flyer beginnt, eskaliert schnell zu Postern, Einladungen, Newslettern und Projekten, die man eigentlich einem Profi hätte überlassen sollen. Spricht sich das erst einmal herum, gibt es kaum noch ein Zurück. Wenn die Nachbarn mit USB-Sticks vor der Tür stehen, ist es womöglich schon zu spät."
 }

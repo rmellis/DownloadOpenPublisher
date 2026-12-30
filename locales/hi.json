@@ -224,5 +224,7 @@
   "eco.pt_t": "Patreon पर समर्थन करें",
   "eco.pt_d": "इसे सभी के लिए मुफ़्त बनाए रखने में मदद करें",
   "footer.blurb_html": "OpenPublisher 100% मुफ़्त और ओपन सोर्स है। यदि इसने आपका समय बचाया है, तो <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a> पर एक स्टार देने पर विचार करें।",
-  "footer.legal_html": "GNU General Public License v2 के अंतर्गत लाइसेंस प्राप्त। संपर्क: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "GNU General Public License v2 के अंतर्गत लाइसेंस प्राप्त। संपर्क: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "मोहल्ले का प्रिंट शॉप",
+  "footer.notice_html": "<strong>चेतावनी:</strong> OpenPublisher आम लोगों को पूरे मोहल्ले का अनौपचारिक प्रिंटर बनाने के लिए जाना जाता है। जो काम एक साधारण फ़्लायर से शुरू होता है, वह जल्दी ही पोस्टर, निमंत्रण पत्र, न्यूज़लेटर और ऐसे प्रोजेक्ट्स तक पहुँच सकता है जिन्हें असल में किसी पेशेवर पर छोड़ देना चाहिए था। एक बार बात फैल जाए, तो शायद वापसी का कोई रास्ता न बचे। अगर पड़ोसी USB स्टिक लेकर आने लगें, तो समझिए शायद पहले ही बहुत देर हो चुकी है।"
 }

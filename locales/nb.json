@@ -224,5 +224,7 @@
   "eco.pt_t": "Støtt på Patreon",
   "eco.pt_d": "Hjelp til med å holde det gratis for alle",
   "footer.blurb_html": "OpenPublisher er 100% gratis og åpen kildekode. Hvis det har spart deg for tid, bør du vurdere å gi en stjerne på <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "Lisensiert under GNU General Public License v2. Kontakt: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "Lisensiert under GNU General Public License v2. Kontakt: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "Nabolagets Trykkeri",
+  "footer.notice_html": "<strong>ADVARSEL:</strong> OpenPublisher er kjent for å forvandle helt vanlige mennesker til nabolagets uoffisielle trykkeri. Det som starter som en enkel løpeseddel, kan raskt eskalere til plakater, invitasjoner, nyhetsbrev og ting som egentlig burde vært overlatt til en profesjonell. Når ryktet først sprer seg, er det kanskje ingen vei tilbake. Hvis naboene begynner å dukke opp med USB-pinner, kan det allerede være for sent."
 }

@@ -224,5 +224,7 @@
   "eco.pt_t": "Wesprzyj na Patreon",
   "eco.pt_d": "Pomóż utrzymać projekt darmowym dla wszystkich",
   "footer.blurb_html": "OpenPublisher jest w 100% darmowy i otwartoźródłowy. Jeśli zaoszczędził Ci czas, rozważ zostawienie gwiazdki na <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "Licencjonowano na zasadach GNU General Public License v2. Kontakt: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "Licencjonowano na zasadach GNU General Public License v2. Kontakt: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "Osiedlowa Drukarnia",
+  "footer.notice_html": "<strong>UWAGA:</strong> OpenPublisher znany jest z tego, że zamienia zupełnie zwyczajnych ludzi w nieoficjalną drukarnię dla całego sąsiedztwa. To, co zaczyna się od prostej ulotki, potrafi szybko przerodzić się w plakaty, zaproszenia, biuletyny i projekty, które naprawdę warto było zostawić profesjonaliście. Gdy wieść się rozniesie, może nie być już odwrotu. Jeśli sąsiedzi zaczynają przychodzić z pendrive'ami USB, może być już za późno."
 }

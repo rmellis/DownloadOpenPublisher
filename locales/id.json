@@ -224,5 +224,7 @@
   "eco.pt_t": "Dukung di Patreon",
   "eco.pt_d": "Bantu agar tetap gratis bagi semua orang",
   "footer.blurb_html": "OpenPublisher 100% gratis dan sumber terbuka. Jika aplikasi ini menghemat waktu Anda, pertimbangkan memberi bintang di <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "Dilisensikan di bawah GNU General Public License v2. Kontak: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "Dilisensikan di bawah GNU General Public License v2. Kontak: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "Percetakan Tetangga",
+  "footer.notice_html": "<strong>PERINGATAN:</strong> OpenPublisher dikenal sering mengubah orang biasa menjadi percetakan tidak resmi bagi seluruh lingkungan sekitar. Apa yang berawal dari selebaran sederhana bisa cepat berkembang menjadi poster, undangan, buletin, dan hal-hal yang sebenarnya lebih baik diserahkan kepada profesional. Begitu kabar tersebar, mungkin tidak ada jalan kembali. Jika tetangga mulai berdatangan membawa flashdisk USB, bisa jadi sudah terlambat."
 }

@@ -224,5 +224,7 @@
   "eco.pt_t": "Apoya en Patreon",
   "eco.pt_d": "Ayuda a mantenerlo gratis para todos",
   "footer.blurb_html": "OpenPublisher es 100 % gratuito y de código abierto. Si te ahorró tiempo, considera dejar una estrella en <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "Bajo licencia GNU General Public License v2. Contacto: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "Bajo licencia GNU General Public License v2. Contacto: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "La imprenta del vecindario",
+  "footer.notice_html": "<strong>ADVERTENCIA:</strong> Se sabe que OpenPublisher convierte a personas completamente normales en la imprenta extraoficial del vecindario. Lo que empieza como un simple folleto puede escalar rápidamente a carteles, invitaciones, boletines y proyectos que en realidad deberían haberse dejado a un profesional. Una vez que se corre la voz, puede que no haya vuelta atrás. Si los vecinos empiezan a llegar con memorias USB, quizá ya sea demasiado tarde."
 }

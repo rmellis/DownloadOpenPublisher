@@ -224,5 +224,7 @@
   "eco.pt_t": "Patreon으로 후원하기",
   "eco.pt_d": "모두를 위해 무료로 유지할 수 있도록 돕기",
   "footer.blurb_html": "OpenPublisher는 100% 무료 오픈 소스입니다. 시간을 아끼는 데 도움이 되었다면 <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>에서 스타를 눌러 주세요.",
-  "footer.legal_html": "GNU General Public License v2에 따라 라이선스가 부여됩니다. 문의: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "GNU General Public License v2에 따라 라이선스가 부여됩니다. 문의: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "동네 비공식 인쇄소",
+  "footer.notice_html": "<strong>주의:</strong> OpenPublisher는 지극히 평범한 사람을 동네 비공식 인쇄소로 만들어 버리는 것으로 잘 알려져 있습니다. 간단한 전단지 한 장으로 시작한 일이 어느새 포스터, 초대장, 소식지, 그리고 솔직히 전문가에게 맡겼어야 할 작업으로 빠르게 커질 수 있습니다. 일단 소문이 나면 되돌리기 어려울지도 모릅니다. 이웃들이 USB 메모리를 들고 찾아오기 시작했다면 이미 늦었을 수 있습니다."
 }

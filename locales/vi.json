@@ -224,5 +224,7 @@
   "eco.pt_t": "Ủng hộ trên Patreon",
   "eco.pt_d": "Chung tay giữ ứng dụng miễn phí cho mọi người",
   "footer.blurb_html": "OpenPublisher hoàn toàn miễn phí 100% và là mã nguồn mở. Nếu công cụ giúp bạn tiết kiệm thời gian, hãy cân nhắc tặng một ngôi sao trên <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "Phát hành theo giấy phép GNU General Public License v2. Liên hệ: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "Phát hành theo giấy phép GNU General Public License v2. Liên hệ: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "Tiệm In Khu Phố",
+  "footer.notice_html": "<strong>CẢNH BÁO:</strong> OpenPublisher nổi tiếng với việc biến những người hoàn toàn bình thường thành tiệm in không chính thức của cả khu phố. Chuyện bắt đầu từ một tờ rơi đơn giản có thể nhanh chóng leo thang thành áp phích, thiệp mời, bản tin và những thứ lẽ ra nên giao cho dân chuyên nghiệp. Một khi tiếng lành đồn xa, có lẽ sẽ không còn đường lui. Nếu hàng xóm bắt đầu cầm USB sang nhà, có thể đã quá muộn rồi."
 }

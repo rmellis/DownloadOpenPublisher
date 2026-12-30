@@ -224,5 +224,7 @@
   "eco.pt_t": "Patreon で支援する",
   "eco.pt_d": "誰もが無料で使い続けられるように支援",
   "footer.blurb_html": "OpenPublisher は完全無料・オープンソースです。お役に立ちましたら、<a href=\"https://github.com/rmellis/open-publisher\">GitHub</a> でスターを付けていただけると励みになります。",
-  "footer.legal_html": "GNU General Public License v2 に基づきライセンスされています。お問い合わせ: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "GNU General Public License v2 に基づきライセンスされています。お問い合わせ: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "ご近所の印刷屋さん",
+  "footer.notice_html": "<strong>注意:</strong> OpenPublisher は、ごく普通の人物をご近所非公式の印刷屋さんへと変貌させることで知られています。ちょっとしたチラシ作りから始まったはずが、あっという間にポスター、招待状、ニュースレター、さらにはプロに任せるべきだった大作へとエスカレートしがちです。一度うわさが広まると、もう後戻りはできないかもしれません。ご近所さんが USB メモリを手に訪ねてくるようになったら、すでに手遅れです。"
 }

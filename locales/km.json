@@ -224,5 +224,7 @@
   "eco.pt_t": "គាំទ្រលើ Patreon",
   "eco.pt_d": "ជួយរក្សាឱ្យប្រើប្រាស់ឥតគិតថ្លៃសម្រាប់គ្រប់គ្នា",
   "footer.blurb_html": "OpenPublisher គឺឥតគិតថ្លៃ 100% និងជាប្រភពបើកចំហ។ ប្រសិនបើវាជួយសន្សំពេលវេលារបស់អ្នក សូមពិចារណាដាក់ផ្កាយលើ <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>។",
-  "footer.legal_html": "ផ្ដល់អាជ្ញាប័ណ្ណក្រោម GNU General Public License v2។ ទំនាក់ទំនង៖ <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "ផ្ដល់អាជ្ញាប័ណ្ណក្រោម GNU General Public License v2។ ទំនាក់ទំនង៖ <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "រោងពុម្ពប្រចាំសង្កាត់",
+  "footer.notice_html": "<strong>ការព្រមាន៖</strong> OpenPublisher ត្រូវបានគេស្គាល់ថាអាចប្រែក្លាយមនុស្សធម្មតាៗ ទៅជារោងពុម្ពក្រៅផ្លូវការប្រចាំភូមិសង្កាត់។ អ្វីដែលចាប់ផ្តើមពីខិត្តប័ណ្ណសាមញ្ញមួយ អាចរីករាលដាលយ៉ាងឆាប់រហ័សទៅជាផ្ទាំងរូបភាព ធៀបអញ្ជើញ ព្រឹត្តិបត្រព័ត៌មាន និងការងារដែលគួរតែទុកឲ្យអ្នកជំនាញធ្វើ។ នៅពេលដែលដំណឹងសាយភាយហើយ ប្រហែលជាគ្មានផ្លូវថយក្រោយទេ។ ប្រសិនបើអ្នកជិតខាងចាប់ផ្តើមកាន់ USB មករកអ្នក វាប្រហែលជាហួសពេលទៅហើយ។"
 }

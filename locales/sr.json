@@ -224,5 +224,7 @@
   "eco.pt_t": "Podržite na Patreonu",
   "eco.pt_d": "Pomozite da ostane besplatno za sve",
   "footer.blurb_html": "OpenPublisher je 100% besplatan i otvorenog koda. Ako vam je uštedeo vreme, razmislite o tome da ostavite zvezdicu na <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "Licencirano pod GNU General Public License v2. Kontakt: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "Licencirano pod GNU General Public License v2. Kontakt: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "Komšijska štamparija",
+  "footer.notice_html": "<strong>UPOZORENJE:</strong> Poznato je da OpenPublisher pretvara sasvim obične ljude u nezvaničnu komšijsku štampariju. Ono što počne kao jednostavan flajer može brzo da preraste u postere, pozivnice, biltene i stvari koje je zaista trebalo prepustiti profesionalcu. Kada se vest jednom pročuje, možda više nema povratka. Ako komšije počnu da dolaze sa USB fleševima, možda je već prekasno."
 }

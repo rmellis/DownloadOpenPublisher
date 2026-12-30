@@ -224,5 +224,7 @@
   "eco.pt_t": "在 Patreon 上贊助支持",
   "eco.pt_d": "協助讓它永遠對所有人免費開放",
   "footer.blurb_html": "OpenPublisher 100% 免費且開源。如果它為您節省了時間，歡迎在 <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a> 上為我們點亮一顆 Star。",
-  "footer.legal_html": "依據 GNU General Public License v2 授權條款發布。聯絡信箱：<a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "依據 GNU General Public License v2 授權條款發布。聯絡信箱：<a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "鄰里非官方影印店",
+  "footer.notice_html": "<strong>警告：</strong>OpenPublisher 向來擅長把普通人變成街坊鄰居的非官方印刷店。原本只是一張簡單的傳單，很快就會升級成海報、邀請函、社區電子報，甚至一些本來該交給專業人士的作品。一旦消息傳開，可能就再也回不了頭了。如果鄰居已經開始拿著 USB 隨身碟找上門，那恐怕為時已晚。"
 }

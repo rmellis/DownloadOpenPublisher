@@ -224,5 +224,7 @@
   "eco.pt_t": "ادعمنا على Patreon",
   "eco.pt_d": "ساهم في إبقائه مجانيا للجميع",
   "footer.blurb_html": "OpenPublisher مجاني 100% ومفتوح المصدر. إذا وفّر عليك الوقت، فكّر في ترك نجمة على <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "مرخّص بموجب GNU General Public License v2. للتواصل: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "مرخّص بموجب GNU General Public License v2. للتواصل: <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "مطبعة الحي غير الرسمية",
+  "footer.notice_html": "<strong>تحذير:</strong> من المعروف أن OpenPublisher يحوّل أشخاصًا عاديين تمامًا إلى مطبعة الحي غير الرسمية. ما يبدأ بمنشور بسيط قد يتطور سريعًا إلى ملصقات ودعوات ونشرات إخبارية وأمور كان يُفترض تركها لمحترف. وبمجرد أن ينتشر الخبر، قد لا يكون هناك طريق للعودة. إذا بدأ الجيران بالقدوم مع ذاكرات USB، فقد يكون الأوان قد فات بالفعل."
 }

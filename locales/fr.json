@@ -224,5 +224,7 @@
   "eco.pt_t": "Soutenir sur Patreon",
   "eco.pt_d": "Aidez à le garder gratuit pour tous",
   "footer.blurb_html": "OpenPublisher est 100 % gratuit et open source. S'il vous a fait gagner du temps, pensez à laisser une étoile sur <a href=\"https://github.com/rmellis/open-publisher\">GitHub</a>.",
-  "footer.legal_html": "Sous licence GNU General Public License v2. Contact : <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>"
+  "footer.legal_html": "Sous licence GNU General Public License v2. Contact : <a href=\"mailto:info@openpublisher.app\">info@openpublisher.app</a>",
+  "footer.notice_label": "L'Imprimerie du Quartier",
+  "footer.notice_html": "<strong>AVERTISSEMENT :</strong> OpenPublisher est connu pour transformer des gens tout à fait ordinaires en imprimeurs officieux du quartier. Ce qui commence par un simple prospectus peut vite dégénérer en affiches, invitations, bulletins et projets qui auraient vraiment dû être confiés à un professionnel. Une fois le bruit répandu, il n'y a parfois plus de retour en arrière. Si vos voisins commencent à arriver avec des clés USB, il est peut-être déjà trop tard."
 }
