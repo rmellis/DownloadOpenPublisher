@@ -1,42 +1,31 @@
-# Open Publisher - Desktop Experience Landing Page
+# OpenPublisher - Get Portal (get.openpublisher.app)
 
-This repository contains the official download and documentation landing page for **Open Publisher**. Designed to highlight the software's native desktop integration across Windows, macOS, Linux, and FreeBSD, the page serves as a centralized hub for all 9 native release packages, portable versions, and an interactive user guide.
+The official landing and download portal for **OpenPublisher**, the free, open-source alternative to Microsoft Publisher. It is WebApp-first: visitors can launch the web app instantly, or pick an installed desktop package for Windows, macOS, Linux or FreeBSD.
 
-## ✨ Key Web Features
+## Page structure
 
-This landing page was built to professional standards with a clean, cohesive teal green and white design system:
+* **Sticky topbar:** logo mark, nav links (Web App, Features, Downloads, Knowledge Base, Status, GitHub), Light / Dark theme toggle and the **Launch Web App** call to action.
+* **Hero:** DTP-framed split hero with a millimeter ruler strip, registration and crop marks, dual calls to action (web app and auto-detected desktop download).
+* **Feature bento:** the capabilities of the live web engine (30 languages, document import, creative and puzzle studios, print-shop output, page-layout tools, open format).
+* **Downloads:** Windows / macOS / Linux / FreeBSD switcher with every package pinned to a specific GitHub release, plus smart macOS architecture detection.
+* **Community and footer:** Knowledge Base, Status, GitHub, YouTube and Patreon.
 
-* **Instant Segmented OS Switcher:** An Apple-style segmented control right in the hero section that instantly displays download options for Windows, macOS, Linux, or FreeBSD.
-* **Smart Client-Side OS Detection:** Automatically detects the visitor's operating system and presents recommended packages with local package icons above the fold.
-* **Ribbon & Workspace Showcase:** Interactive Apple-style product tour featuring Interface Overview and all 7 Ribbon tabs (Home, Insert, WordArt, Picture Tools, Page Design, Templates, File Safety).
-* **Engineering Spotlights:** Deep architectural explanations of physical units (cm, mm, inches), 300 DPI zero-spillage printing, 4-step atomic save pipelines, and unified cross-platform clipboard parity.
-* **72 Client Features Catalog:** Searchable, real-time filtered directory of all 72 technical client enhancements introduced in V5.
-* **Knowledge Base Portal:** Direct integration with the official documentation hub at `kb.openpublisher.app`.
-* **Keyboard Shortcuts Directory:** Live-filterable reference table for platform accelerators.
+## Files
 
-## 📂 File Structure
+* `index.html`: page structure and content. The default Windows download panel is pre-rendered here so there is no layout shift on load.
+* `style.css`: design tokens (Light by default, Dark via `data-theme="dark"`), layout and responsive rules.
+* `script.js`: theme toggle, mobile menu, OS detection, download panel rendering and the macOS recommender. All pinned release URLs live in this file.
+* `images/`: local screenshots and package icons (WebP siblings are used for the heavy screenshots).
+* `CNAME` and `sitemap.xml`: custom domain (`get.openpublisher.app`) and search engine sitemap.
 
-The codebase is modular, lightweight, and separated by concern for easy maintenance:
+## Design language
 
-* `index.html`: The semantic HTML structure and content payload for Open Publisher V5.
-* `images/`: Local image assets for ribbon tours, platform previews, and package icons. Swap screenshots and icons directly in this folder without an IDE.
-* `style.css`: All styling, Apple-inspired layout, CSS design tokens, and responsive queries.
-* `script.js`: Client-side logic for segmented OS switching, all-formats dialog, ribbon tour, and real-time filtering.
-* `sitemap.xml`: Search engine sitemap.
+Brand teal (`#007670`, `#1e9495`, `#0f5f60`) on paper (`#f4f6f5`) and white, deep ink text (`#0b2222`), with Bricolage Grotesque (display), Inter (body) and JetBrains Mono (metadata). Dark mode uses the same `#041010` palette as `stats.openpublisher.app`.
 
-## 🚀 How to Use
+## Local use
 
-This project is completely vanilla and requires no build tools, preprocessors, or dependencies. 
+The site is plain HTML, CSS and JavaScript with no build step. Open `index.html` in a browser, or serve the folder with any static file server.
 
-1. Clone or download this repository.
-2. Open `index.html` in any modern web browser.
-3. To edit styles or text, modify the respective `.css`, `.html`, or `.js` files and refresh the page.
+## License
 
-## 🛠️ Technologies Used
-
-* **HTML5** (Semantic structure, inline SVGs)
-* **CSS3** (Bento Grid, Flexbox, Custom Scrollbars, CSS Variables)
-* **Vanilla JavaScript** (OS detection, segmented switching, real-time filtering)
-
----
-*Created for the Open Publisher project.*
+OpenPublisher is licensed under the GNU General Public License v2.
