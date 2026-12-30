@@ -807,6 +807,21 @@ html[data-theme="dark"] .faq-item[open] summary::after {
 .faq-body p { margin: 12px 0 0; }
 .faq-body strong { color: var(--ink); font-weight: 600; }
 
+.faq-more {
+    margin-top: 22px;
+    padding: 18px 22px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 20px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: var(--shadow-sm);
+}
+.faq-more p { margin: 0; font-size: 14.5px; color: var(--muted); }
+
 /* ===================== DOWNLOADS ===================== */
 .dl-card {
     background: var(--card);
