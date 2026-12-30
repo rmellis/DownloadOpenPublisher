@@ -421,7 +421,71 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     /* ==========================================================================
-       6. Boot: auto-detect OS (Windows is pre-rendered in HTML for 0 CLS)
+       6. Interface Tour screenshot switcher (0 CLS fixed stage)
+       ========================================================================== */
+    const TOUR_CAPTIONS = [
+        {
+            title: 'Start Dashboard & 280+ Templates',
+            text: 'Launch straight into blank page sizes, ready-made flyers, brochures, and newsletters, or reopen local Recent Files with live Page 1 thumbnails.'
+        },
+        {
+            title: 'Microsoft Publisher (.pub) Import',
+            text: 'Bring legacy .pub publications into OpenPublisher as editable text boxes, shapes, arrows, images, and tables.'
+        },
+        {
+            title: 'Wrap Text Contours & Multi-Column Layouts',
+            text: 'Flow newsletters and bulletins cleanly around artwork with linked text boxes and custom Edit Wrap Points.'
+        },
+        {
+            title: '11 Offline Creative & Puzzle Studios',
+            text: 'Generate pure-vector word searches, crosswords, mazes, sudoku, calcudoku, tournament brackets, coloring pages, mandalas, and 3D paper nets.'
+        },
+        {
+            title: '30 Built-In Languages & Full RTL Mirroring',
+            text: 'Switch instantly between 30 native UI languages including full Arabic right-to-left workspace mirroring, Khmer, Korean, Japanese, and Chinese.'
+        },
+        {
+            title: 'Dark Mode & Crisp Print Workflow',
+            text: 'Switch effortlessly between Light, Dark, and Bright themes while keeping true paper stock colors and 384 DPI vector print accuracy.'
+        }
+    ];
+
+    const tourTabs = Array.from(document.querySelectorAll('.tour-tab'));
+    const tourImgs = Array.from(document.querySelectorAll('.tour-img'));
+    const tourCaptionTitle = document.getElementById('tourCaptionTitle');
+    const tourCaptionText = document.getElementById('tourCaptionText');
+
+    const selectTourShot = (index) => {
+        const safeIdx = Math.max(0, Math.min(TOUR_CAPTIONS.length - 1, Number(index) || 0));
+        tourTabs.forEach((tab, idx) => {
+            const active = idx === safeIdx;
+            tab.classList.toggle('active', active);
+            tab.setAttribute('aria-selected', active ? 'true' : 'false');
+            tab.setAttribute('tabindex', active ? '0' : '-1');
+        });
+        tourImgs.forEach((imgEl, idx) => {
+            imgEl.classList.toggle('is-active', idx === safeIdx);
+        });
+        const cap = TOUR_CAPTIONS[safeIdx];
+        if (cap) {
+            if (tourCaptionTitle) tourCaptionTitle.textContent = cap.title;
+            if (tourCaptionText) tourCaptionText.textContent = cap.text;
+        }
+    };
+
+    tourTabs.forEach((tab, idx) => {
+        tab.addEventListener('click', () => selectTourShot(idx));
+        tab.addEventListener('keydown', (e) => {
+            if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+            e.preventDefault();
+            const next = tourTabs[(idx + (e.key === 'ArrowRight' ? 1 : -1) + tourTabs.length) % tourTabs.length];
+            next.focus();
+            next.click();
+        });
+    });
+
+    /* ==========================================================================
+       7. Boot: auto-detect OS (Windows is pre-rendered in HTML for 0 CLS)
        ========================================================================== */
     const platform = detectPlatform();
 

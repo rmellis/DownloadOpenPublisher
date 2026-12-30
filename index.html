@@ -41,23 +41,130 @@
     <meta name="twitter:description" content="A 100% free, open-source alternative to Microsoft Publisher. Open the web app instantly or download the desktop app.">
     <meta name="twitter:image" content="https://get.openpublisher.app/images/social_share_preview.png">
 
-    <!-- Schema.org SoftwareApplication JSON-LD -->
+    <!-- Schema.org SoftwareApplication + FAQPage JSON-LD -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "OpenPublisher",
-      "url": "https://get.openpublisher.app/",
-      "softwareVersion": "5",
-      "operatingSystem": "Web Browser, Windows XP, Windows 10/11, macOS 10.15 - 26 Tahoe+ (Apple Silicon & Intel), Linux (GLIBC 2.28+), FreeBSD 13-15",
-      "applicationCategory": "DesignApplication",
-      "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "description": "A 100% free, open-source alternative to Microsoft Publisher that runs in any modern browser or as a native desktop app. Zero ads, zero signup, zero watermarks."
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "OpenPublisher",
+          "url": "https://get.openpublisher.app/",
+          "installUrl": "https://openpublisher.app/",
+          "downloadUrl": "https://get.openpublisher.app/#downloads",
+          "softwareHelp": "https://kb.openpublisher.app/",
+          "softwareVersion": "5",
+          "operatingSystem": "Web Browser, Windows XP, Windows 10/11, macOS 10.15 - 26 Tahoe+ (Apple Silicon & Intel), Linux (GLIBC 2.28+), FreeBSD 13-15",
+          "applicationCategory": "DesignApplication",
+          "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+          "isAccessibleForFree": true,
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "screenshot": [
+            "https://get.openpublisher.app/images/hero_window_mockup.webp",
+            "https://get.openpublisher.app/images/showcase_dashboard.webp",
+            "https://get.openpublisher.app/images/showcase_pub_import.webp",
+            "https://get.openpublisher.app/images/showcase_fun_studios.webp"
+          ],
+          "inLanguage": [
+            "en", "ar", "fil", "de", "ja", "es", "th", "pt", "it", "fr",
+            "uk", "nl", "id", "pl", "hi", "zh-CN", "ro", "tr", "da", "el",
+            "km", "ms", "cs", "hu", "sv", "sr", "ko", "zh-TW", "vi", "nb"
+          ],
+          "featureList": [
+            "100% client-side offline Word (.docx) import into editable text boxes, lists, tables, images and shapes",
+            "100% local PDF editing, Excel (.xlsx/.xls/.csv/.tsv) Spreadsheet Import Assistant, and multi-page TIFF support",
+            "Optional open-source RAM-only Microsoft Publisher (.pub) and legacy Word (.doc) converter with custom shape and table sidecars",
+            "30 built-in UI languages with instant switching, native script stacks and full Arabic right-to-left (RTL) mirroring",
+            "11 offline pure-vector creative and puzzle studios: 3D Paper Nets, Coloring Book & Mandalas, Parametric Maze Architect, Sudoku & Calcudoku, Tournament Brackets, Word Search, Crosswords, Codebreaker, Cryptograms, Connect the Dots and Bingo",
+            "100% offline ISO/IEC 18004 pure-vector SVG QR Code Studio",
+            "Vector text and clickable links PDF export, 384 DPI lossless printing, Saddle-Stitch Booklet imposition and Colored Paper Stock Proofing",
+            "Multi-column linked text boxes, Wrap Text with Edit Wrap Points, Find & Replace, Master Pages and Parametric AutoShapes",
+            "Open local .opub JSON file format with automatic image deduplication and zero vendor lock-in"
+          ],
+          "sameAs": [
+            "https://openpublisher.app/",
+            "https://kb.openpublisher.app/",
+            "https://stats.openpublisher.app/",
+            "https://github.com/rmellis/open-publisher",
+            "https://www.youtube.com/@OpenPublisher",
+            "https://www.patreon.com/c/OpenPublisher"
+          ],
+          "description": "A 100% free, open-source alternative to Microsoft Publisher that runs in any modern browser or as a native desktop app. Zero ads, zero signup, zero watermarks."
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does OpenPublisher open Word (.docx), PDF, Excel, and TIFF files offline?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Modern Word (.docx) documents, PDFs, Excel spreadsheets (.xlsx and .xls), CSV/TSV files, and single or multi-page TIFF images are all unpacked and edited 100% locally inside your browser or desktop app with zero server upload."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can OpenPublisher open Microsoft Publisher (.pub) and legacy .doc files?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Because Microsoft's proprietary binary .pub and legacy Word 97-2003 .doc formats have no browser-native parser, OpenPublisher offers an optional open-source conversion server that processes files strictly in RAM and deletes them the instant the editable result is returned, enhanced with custom sidecars for Publisher shapes, arrows, and tables. Organizations and privacy-focused users can also self-host the open-source converter locally."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is OpenPublisher really 100% free with no watermarks, ads, or accounts?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. OpenPublisher is released under the GNU General Public License v2 (GPL v2). Every feature, template, puzzle studio, and print or PDF export is completely free with no account sign-up, no trial timers, no advertising, and no watermarks."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does OpenPublisher compare to Microsoft Publisher, Scribus, and Canva?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "OpenPublisher preserves the familiar ribbon, drag-and-drop text boxes, linked columns, and print workflow of Microsoft Publisher without the steep prepress learning curve of Scribus. Unlike cloud-locked tools such as Canva, OpenPublisher requires no login, saves files locally on your own disk, never paywalls exports, and stays open source."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do desktop app updates work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "OpenPublisher desktop packages for Windows, macOS, Linux, and FreeBSD use a lightweight verified wrapper that automatically loads the latest live OpenPublisher web engine whenever you launch the app. You install once and receive new features, templates, and language updates automatically without having to re-download installers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can schools and Chromebooks use OpenPublisher without IT installing anything?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Open https://openpublisher.app in Chrome, Edge, Firefox, or Safari to start designing immediately with zero installation and no admin rights. It works smoothly on Chromebooks, tablets, and locked-down school or workplace computers, and can also be installed as a browser app (PWA) or added to the macOS Dock from Safari."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the .opub file format, and is there any vendor lock-in?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "OpenPublisher saves projects as .opub files, a clean, human-readable open JSON format stored on your own device with automatic in-file image deduplication to keep multi-page files compact. You can also export publications at any time to standard vector PDF, high-resolution PNG, or HTML with zero lock-in."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which 30 languages are built into OpenPublisher?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "OpenPublisher includes 30 complete built-in languages with instant switching: English, Arabic (with full right-to-left interface mirroring), Filipino (Tagalog), German, Japanese, Spanish, Thai, Portuguese, Italian, French, Ukrainian, Dutch, Indonesian, Polish, Hindi, Simplified Chinese, Traditional Chinese (Taiwan), Romanian, Turkish, Danish, Greek, Khmer, Malay, Czech, Hungarian, Swedish, Serbian (Latin), Korean, Vietnamese, and Norwegian."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
     <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5e8bde4a6d6d40269a62c37247115463"}'></script>
@@ -92,10 +199,11 @@
             <nav class="nav" id="siteNav" aria-label="Primary">
                 <a class="nav-link" href="https://openpublisher.app">Web App</a>
                 <a class="nav-link" href="#features">Features</a>
+                <a class="nav-link" href="#showcase">Tour</a>
                 <a class="nav-link" href="#downloads">Downloads</a>
+                <a class="nav-link" href="#faq">FAQ</a>
                 <a class="nav-link" href="https://kb.openpublisher.app">Knowledge Base</a>
                 <a class="nav-link" href="https://stats.openpublisher.app">Status</a>
-                <a class="nav-link" href="https://github.com/rmellis/open-publisher">GitHub</a>
             </nav>
 
             <div class="topbar-actions">
@@ -202,8 +310,42 @@
                         <li lang="fr">Fran&ccedil;ais</li>
                         <li lang="es">Espa&ntilde;ol</li>
                         <li lang="da">Dansk</li>
-                        <li class="chip-more">+ more</li>
                     </ul>
+                    <details class="lang-details">
+                        <summary>View all 30 built-in languages</summary>
+                        <ul class="lang-all" aria-label="Complete list of all 30 supported languages">
+                            <li>English</li>
+                            <li><span lang="ar" dir="rtl">العربية</span> (Arabic, RTL)</li>
+                            <li>Filipino (Tagalog)</li>
+                            <li><span lang="de">Deutsch</span> (German)</li>
+                            <li><span lang="ja">日本語</span> (Japanese)</li>
+                            <li><span lang="es">Espa&ntilde;ol</span> (Spanish)</li>
+                            <li><span lang="th">ภาษาไทย</span> (Thai)</li>
+                            <li><span lang="pt">Portugu&ecirc;s</span> (Portuguese)</li>
+                            <li><span lang="it">Italiano</span> (Italian)</li>
+                            <li><span lang="fr">Fran&ccedil;ais</span> (French)</li>
+                            <li><span lang="uk">Українська</span> (Ukrainian)</li>
+                            <li><span lang="nl">Nederlands</span> (Dutch)</li>
+                            <li><span lang="id">Bahasa Indonesia</span> (Indonesian)</li>
+                            <li><span lang="pl">Polski</span> (Polish)</li>
+                            <li><span lang="hi">हिन्दी</span> (Hindi)</li>
+                            <li><span lang="zh-CN">简体中文</span> (Simplified Chinese)</li>
+                            <li><span lang="zh-TW">繁體中文</span> (Traditional Chinese)</li>
+                            <li><span lang="ro">Rom&acirc;n&#259;</span> (Romanian)</li>
+                            <li><span lang="tr">T&uuml;rk&ccedil;e</span> (Turkish)</li>
+                            <li><span lang="da">Dansk</span> (Danish)</li>
+                            <li><span lang="el">&Epsilon;&lambda;&lambda;&eta;&nu;&iota;&kappa;&#940;</span> (Greek)</li>
+                            <li><span lang="km">ខ្មែរ</span> (Khmer)</li>
+                            <li><span lang="ms">Bahasa Melayu</span> (Malay)</li>
+                            <li><span lang="cs">&#268;e&scaron;tina</span> (Czech)</li>
+                            <li><span lang="hu">Magyar</span> (Hungarian)</li>
+                            <li><span lang="sv">Svenska</span> (Swedish)</li>
+                            <li><span lang="sr">Srpski</span> (Serbian Latin)</li>
+                            <li><span lang="ko">한국어</span> (Korean)</li>
+                            <li><span lang="vi">Ti&#7871;ng Vi&#7879;t</span> (Vietnamese)</li>
+                            <li><span lang="nb">Norsk</span> (Norwegian)</li>
+                        </ul>
+                    </details>
                 </article>
 
                 <!-- Card 2 -->
@@ -291,6 +433,54 @@
             </div>
         </section>
 
+        <!-- ===================== INTERFACE TOUR ===================== -->
+        <section class="wrap section" id="showcase" aria-labelledby="showcaseTitle">
+            <header class="section-head">
+                <p class="eyebrow">Interface Tour</p>
+                <h2 class="section-title" id="showcaseTitle">See OpenPublisher in action</h2>
+                <p class="section-sub">A familiar ribbon workspace built for real-world publications, from quick one-page flyers to multi-page booklets and classroom activity packs.</p>
+                <ul class="use-cases" aria-label="Common publication types">
+                    <li>Church Bulletins</li>
+                    <li>School Worksheets &amp; Puzzle Packs</li>
+                    <li>Club Newsletters</li>
+                    <li>Tri-Fold Brochures</li>
+                    <li>10-Up Business Cards</li>
+                    <li>Saddle-Stitch Booklets</li>
+                    <li>3D Paper Crafts</li>
+                </ul>
+            </header>
+
+            <div class="tour-card">
+                <div class="tour-tabs" role="tablist" aria-label="Editor screenshots">
+                    <button class="tour-tab active" type="button" role="tab" data-shot="0" aria-selected="true" aria-controls="tourStage">Start Dashboard</button>
+                    <button class="tour-tab" type="button" role="tab" data-shot="1" aria-selected="false" aria-controls="tourStage" tabindex="-1">.pub Import</button>
+                    <button class="tour-tab" type="button" role="tab" data-shot="2" aria-selected="false" aria-controls="tourStage" tabindex="-1">Wrap Text &amp; Columns</button>
+                    <button class="tour-tab" type="button" role="tab" data-shot="3" aria-selected="false" aria-controls="tourStage" tabindex="-1">11 Puzzle Studios</button>
+                    <button class="tour-tab" type="button" role="tab" data-shot="4" aria-selected="false" aria-controls="tourStage" tabindex="-1">30 Languages &amp; RTL</button>
+                    <button class="tour-tab" type="button" role="tab" data-shot="5" aria-selected="false" aria-controls="tourStage" tabindex="-1">Dark Mode</button>
+                </div>
+
+                <div class="tour-stage" id="tourStage" role="tabpanel">
+                    <div class="tour-viewport">
+                        <i class="crop crop-tl" aria-hidden="true"></i>
+                        <i class="crop crop-tr" aria-hidden="true"></i>
+                        <i class="crop crop-bl" aria-hidden="true"></i>
+                        <i class="crop crop-br" aria-hidden="true"></i>
+                        <img class="tour-img is-active" data-shot-img="0" src="images/showcase_dashboard.webp" alt="OpenPublisher Start Dashboard showing blank page presets, recent documents, and 280+ ready-made templates" width="1400" height="766" loading="lazy" decoding="async">
+                        <img class="tour-img" data-shot-img="1" src="images/showcase_pub_import.webp" alt="Imported Microsoft Publisher .pub publication with editable text boxes, shapes, and tables inside OpenPublisher" width="1400" height="1247" loading="lazy" decoding="async">
+                        <img class="tour-img" data-shot-img="2" src="images/showcase_wrap_text.webp" alt="Multi-column publication with custom Wrap Text contour points flowing cleanly around an image" width="1400" height="1093" loading="lazy" decoding="async">
+                        <img class="tour-img" data-shot-img="3" src="images/showcase_fun_studios.webp" alt="OpenPublisher Fun tab showing offline vector puzzle and craft generators" width="1400" height="768" loading="lazy" decoding="async">
+                        <img class="tour-img" data-shot-img="4" src="images/showcase_rtl.webp" alt="OpenPublisher running in Arabic with full right-to-left interface and ribbon mirroring" width="1316" height="876" loading="lazy" decoding="async">
+                        <img class="tour-img" data-shot-img="5" src="images/showcase_dark_mode.webp" alt="OpenPublisher Dark Mode interface with crisp high-contrast workspace styling" width="1400" height="1085" loading="lazy" decoding="async">
+                    </div>
+                    <div class="tour-caption-bar">
+                        <strong id="tourCaptionTitle">Start Dashboard &amp; 280+ Templates</strong>
+                        <p id="tourCaptionText">Launch straight into blank page sizes, ready-made flyers, brochures, and newsletters, or reopen local Recent Files with live Page 1 thumbnails.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- ===================== DOWNLOADS ===================== -->
         <section class="wrap section" id="downloads" aria-labelledby="downloadsTitle">
             <header class="section-head">
@@ -362,6 +552,73 @@
             </div>
         </section>
 
+        <!-- ===================== FAQ ===================== -->
+        <section class="wrap section" id="faq" aria-labelledby="faqTitle">
+            <header class="section-head">
+                <p class="eyebrow">Questions &amp; Answers</p>
+                <h2 class="section-title" id="faqTitle">Frequently asked questions</h2>
+                <p class="section-sub">Straight answers on offline file formats, privacy, Microsoft Publisher compatibility, and school or desktop deployment.</p>
+            </header>
+
+            <div class="faq-grid">
+                <details class="faq-item">
+                    <summary>Does OpenPublisher open Word (.docx), PDF, Excel, and TIFF files offline?</summary>
+                    <div class="faq-body">
+                        <p>Yes. Modern <strong>Word (.docx)</strong> documents, <strong>PDFs</strong>, <strong>Excel spreadsheets (.xlsx and .xls)</strong>, <strong>CSV/TSV</strong> files, and single or multi-page <strong>TIFF</strong> images are all unpacked and edited 100% locally inside your browser or desktop app with zero server upload.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Can OpenPublisher open Microsoft Publisher (.pub) and legacy .doc files?</summary>
+                    <div class="faq-body">
+                        <p>Yes. Because Microsoft's proprietary binary <strong>.pub</strong> and legacy Word 97-2003 <strong>.doc</strong> formats have no browser-native parser, OpenPublisher offers an optional open-source conversion server that processes files strictly in RAM and deletes them the instant the editable result is returned, enhanced with custom sidecars for Publisher shapes, arrows, and tables. Organizations and privacy-focused users can also self-host the open-source converter locally.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Is OpenPublisher really 100% free with no watermarks, ads, or accounts?</summary>
+                    <div class="faq-body">
+                        <p>Yes. OpenPublisher is released under the <strong>GNU General Public License v2 (GPL v2)</strong>. Every feature, template, puzzle studio, and print or PDF export is completely free with no account sign-up, no trial timers, no advertising, and no watermarks.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How does OpenPublisher compare to Microsoft Publisher, Scribus, and Canva?</summary>
+                    <div class="faq-body">
+                        <p>OpenPublisher preserves the familiar ribbon, drag-and-drop text boxes, linked columns, and print workflow of Microsoft Publisher without the steep prepress learning curve of Scribus. Unlike cloud-locked tools such as Canva, OpenPublisher requires no login, saves files locally on your own disk, never paywalls exports, and stays open source.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How do desktop app updates work?</summary>
+                    <div class="faq-body">
+                        <p>OpenPublisher desktop packages for Windows, macOS, Linux, and FreeBSD use a lightweight verified wrapper that automatically loads the latest live OpenPublisher web engine whenever you launch the app. You install once and receive new features, templates, and language updates automatically without having to re-download installers.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Can schools and Chromebooks use OpenPublisher without IT installing anything?</summary>
+                    <div class="faq-body">
+                        <p>Yes. Open <a href="https://openpublisher.app">openpublisher.app</a> in Chrome, Edge, Firefox, or Safari to start designing immediately with zero installation and no admin rights. It works smoothly on Chromebooks, tablets, and locked-down school or workplace computers, and can also be installed as a browser app (PWA) or added to the macOS Dock from Safari.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What is the .opub file format, and is there any vendor lock-in?</summary>
+                    <div class="faq-body">
+                        <p>OpenPublisher saves projects as <strong>.opub</strong> files, a clean, human-readable open JSON format stored on your own device with automatic in-file image deduplication to keep multi-page files compact. You can also export publications at any time to standard vector PDF, high-resolution PNG, or HTML with zero lock-in.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Which 30 languages are built into OpenPublisher?</summary>
+                    <div class="faq-body">
+                        <p>OpenPublisher includes 30 complete built-in languages with instant switching: English, Arabic (with full right-to-left interface mirroring), Filipino (Tagalog), German, Japanese, Spanish, Thai, Portuguese, Italian, French, Ukrainian, Dutch, Indonesian, Polish, Hindi, Simplified Chinese, Traditional Chinese (Taiwan), Romanian, Turkish, Danish, Greek, Khmer, Malay, Czech, Hungarian, Swedish, Serbian (Latin), Korean, Vietnamese, and Norwegian.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
         <!-- ===================== COMMUNITY & ECOSYSTEM ===================== -->
         <section class="wrap section" id="community" aria-labelledby="communityTitle">
             <header class="section-head">
@@ -413,7 +670,9 @@
             <nav class="footer-links" aria-label="Footer">
                 <a href="https://openpublisher.app">Web App</a>
                 <a href="#features">Features</a>
+                <a href="#showcase">Interface Tour</a>
                 <a href="#downloads">Downloads</a>
+                <a href="#faq">FAQ</a>
                 <a href="https://kb.openpublisher.app">Knowledge Base</a>
                 <a href="https://stats.openpublisher.app">Status</a>
                 <a href="https://github.com/rmellis/open-publisher">GitHub</a>
