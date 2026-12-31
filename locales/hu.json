@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "Önkicsomagoló POSIX shell csomag asztali regisztrációval",
   "dl.lin_p5_pill": "POSIX Shell",
   "dl.lin_note_html": "<strong>Linux asztali integráció:</strong> Tartalmazza a Noto Color Emoji betűkészletet (megelőzi a hiányzó karakterek helyetti üres négyzeteket), és regisztrálja az <code>application/x-openpublisher</code> MIME típust az XDG asztali adatbázisban.",
+  "dl.lin_flatpark_html": "<strong>Közösségi Flatpak tároló (FlatPark):</strong> Inkább Flatpakon keresztül frissítene? Telepítse a fejlesztő által jóváhagyott <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">FlatPark csomagot</a> (a hivatalos <code>.deb</code> csomagunkat módosítás nélkül tartalmazza, <code>.opub</code> fájltársítással):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi és ARM Linux:</strong> Nyissa meg a(z) <a href=\"https://openpublisher.app\">openpublisher.app</a> oldalt Chromiumban, majd kattintson a címsorban a <strong>Telepítés</strong> gombra a gyors, hardveresen gyorsított asztali alkalmazáshoz, vagy futtassa helyben offline a <code>git clone https://github.com/rmellis/open-publisher.git</code> és <code>python3 -m http.server 8080</code> parancsokkal.",
   "dl.bsd_title": "OpenPublisher FreeBSD-re",
   "dl.bsd_sub": "Natív csomag FreeBSD 13, 14 és 15 (amd64) rendszerekre · Linuxulator-terhelés nélkül.",
   "dl.bsd_badge": "Natív port",

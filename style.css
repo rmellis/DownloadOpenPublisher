@@ -1069,12 +1069,14 @@ html[data-theme="dark"] .pkg-dl { color: var(--teal-glow); }
 .pkg-primary .pkg-dl { color: #fff; }
 .pkg-primary .pkg-icon { border-color: transparent; }
 
-.notes { display: grid; gap: 10px; margin-top: 20px; }
+.notes { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 20px; }
 .note {
     display: flex;
     align-items: flex-start;
     gap: 11px;
     padding: 13px 15px;
+    min-width: 0;
+    max-width: 100%;
     font-size: 13.5px;
     line-height: 1.55;
     color: var(--muted);
@@ -1086,7 +1088,10 @@ html[data-theme="dark"] .pkg-dl { color: var(--teal-glow); }
 html[data-theme="dark"] .note > svg { color: var(--teal-glow); }
 .note p, .note > div { margin: 0; min-width: 0; flex: 1; }
 .note strong { color: var(--ink); font-weight: 600; }
-.note code { font-family: var(--font-mono); font-size: 0.9em; padding: 1px 6px; border-radius: 5px; background: var(--card); border: 1px solid var(--line); color: var(--ink); overflow-wrap: anywhere; }
+.note a { color: var(--teal); font-weight: 500; text-decoration: underline; text-underline-offset: 2px; }
+.note a:hover { color: var(--teal-dark); }
+html[data-theme="dark"] .note a { color: var(--teal-glow); }
+.note code:not(.cmd) { font-family: var(--font-mono); font-size: 0.9em; padding: 1px 6px; border-radius: 5px; background: var(--card); border: 1px solid var(--line); color: var(--ink); overflow-wrap: anywhere; }
 .note-warn { background: var(--warn-bg); border-color: var(--warn-line); color: var(--warn-ink); }
 .note-warn strong { color: var(--warn-ink); }
 .note-warn > svg { color: var(--warn-icon); }
@@ -1102,11 +1107,13 @@ html[data-theme="dark"] .note-warn > svg { color: var(--warn-icon); }
     padding: 11px 14px;
     font-family: var(--font-mono);
     font-size: 13px;
+    line-height: 1.55;
     color: #9ff5ef;
     background: #0b2222;
     border-radius: 10px;
     overflow-x: auto;
-    white-space: nowrap;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
     user-select: all;
 }
 .cmd::before { content: "$ "; color: #6d8987; }

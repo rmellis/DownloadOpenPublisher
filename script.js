@@ -329,7 +329,10 @@ document.addEventListener('DOMContentLoaded', () => {
                         icon: ICON_RUN
                     }
                 ],
-                notesHtml: `<div class="note">${INFO_SVG}<p>${tr('dl.lin_note_html', '<strong>Linux desktop integration:</strong> Bundled with the Noto Color Emoji font (prevents missing-glyph tofu boxes) and registers the MIME type <code>application/x-openpublisher</code> in the XDG desktop database.')}</p></div>`
+                notesHtml:
+                    `<div class="note">${INFO_SVG}<p>${tr('dl.lin_note_html', '<strong>Linux desktop integration:</strong> Bundled with the Noto Color Emoji font (prevents missing-glyph tofu boxes) and registers the MIME type <code>application/x-openpublisher</code> in the XDG desktop database.')}</p></div>` +
+                    `<div class="note">${INFO_SVG}<div><p>${tr('dl.lin_flatpark_html', '<strong>Community Flatpak Repo (FlatPark):</strong> Prefer managed updates via Flatpak? Install the developer-approved <a href="https://flatpark.org/apps/org.openpublisher.OpenPublisher/" target="_blank" rel="noopener noreferrer">FlatPark package</a> (wraps our official <code>.deb</code> unmodified with <code>.opub</code> file associations):')}</p><code class="cmd" dir="ltr" style="margin-top:8px">flatpak remote-add --if-not-exists --user flatpark https://dl.flatpark.org/flatpark.flatpakrepo &amp;&amp; flatpak install --user flatpark org.openpublisher.OpenPublisher</code></div></div>` +
+                    `<div class="note">${INFO_SVG}<p>${tr('dl.lin_rpi_html', '<strong>Raspberry Pi &amp; ARM Linux:</strong> Open <a href="https://openpublisher.app">openpublisher.app</a> in Chromium and click <strong>Install</strong> in the address bar for a fast hardware-accelerated desktop app, or self-host offline with <code>git clone https://github.com/rmellis/open-publisher.git</code> and <code>python3 -m http.server 8080</code>.')}</p></div>`
             },
             bsd: {
                 title: tr('dl.bsd_title', 'OpenPublisher for FreeBSD'),

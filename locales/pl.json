@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "Samorozpakowujący pakiet powłoki POSIX z rejestracją na pulpicie",
   "dl.lin_p5_pill": "Powłoka POSIX",
   "dl.lin_note_html": "<strong>Integracja ze środowiskiem Linux:</strong> Zawiera czcionkę Noto Color Emoji (zapobiega pustym prostokątom przy brakujących znakach) i rejestruje typ MIME <code>application/x-openpublisher</code> w bazie pulpitu XDG.",
+  "dl.lin_flatpark_html": "<strong>Społecznościowe repozytorium Flatpak (FlatPark):</strong> Wolisz zarządzane aktualizacje przez Flatpak? Zainstaluj zatwierdzony przez autora <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">pakiet FlatPark</a> (opakowuje nasz oficjalny plik <code>.deb</code> bez zmian wraz ze skojarzeniem plików <code>.opub</code>):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi i ARM Linux:</strong> Otwórz <a href=\"https://openpublisher.app\">openpublisher.app</a> w Chromium i kliknij <strong>Zainstaluj</strong> na pasku adresu, aby uzyskać szybką aplikację ze sprzętowym przyspieszeniem, lub uruchom lokalnie offline poleceniami <code>git clone https://github.com/rmellis/open-publisher.git</code> oraz <code>python3 -m http.server 8080</code>.",
   "dl.bsd_title": "OpenPublisher dla FreeBSD",
   "dl.bsd_sub": "Natywny pakiet dla FreeBSD 13, 14 i 15 (amd64) · Zero narzutu Linuxulator.",
   "dl.bsd_badge": "Natywny port",

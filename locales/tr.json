@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "Masaüstü kaydı içeren kendinden açılan POSIX kabuk paketi",
   "dl.lin_p5_pill": "POSIX Kabuğu",
   "dl.lin_note_html": "<strong>Linux masaüstü entegrasyonu:</strong> Noto Color Emoji yazı tipiyle birlikte gelir (eksik glif kutucuklarını önler) ve XDG masaüstü veritabanına <code>application/x-openpublisher</code> MIME türünü kaydeder.",
+  "dl.lin_flatpark_html": "<strong>Topluluk Flatpak Deposu (FlatPark):</strong> Flatpak üzerinden yönetilen güncellemeleri mi tercih ediyorsunuz? Geliştirici onaylı <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">FlatPark paketini</a> kurun (resmi <code>.deb</code> paketimizi değiştirmeden sarar ve <code>.opub</code> dosya ilişkilendirmesi sunar):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi ve ARM Linux:</strong> Hızlı, donanım hızlandırmalı bir masaüstü uygulaması için Chromium'da <a href=\"https://openpublisher.app\">openpublisher.app</a> adresini açıp adres çubuğundaki <strong>Yükle</strong> düğmesine tıklayın veya <code>git clone https://github.com/rmellis/open-publisher.git</code> ve <code>python3 -m http.server 8080</code> ile çevrimdışı yerel olarak barındırın.",
   "dl.bsd_title": "FreeBSD için OpenPublisher",
   "dl.bsd_sub": "FreeBSD 13, 14 ve 15 (amd64) için yerel paket · Sıfır Linuxulator ek yükü.",
   "dl.bsd_badge": "Yerel Port",

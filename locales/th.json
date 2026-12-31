@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "ชุดคำสั่ง POSIX shell แบบแตกไฟล์ในตัวพร้อมการลงทะเบียนเดสก์ท็อป",
   "dl.lin_p5_pill": "POSIX Shell",
   "dl.lin_note_html": "<strong>การผสานรวมกับเดสก์ท็อป Linux:</strong> มาพร้อมฟอนต์ Noto Color Emoji ในตัว (ป้องกันปัญหาสัญลักษณ์เป็นกล่องสี่เหลี่ยม) และลงทะเบียน MIME type <code>application/x-openpublisher</code> ในฐานข้อมูลเดสก์ท็อป XDG",
+  "dl.lin_flatpark_html": "<strong>คลัง Flatpak ชุมชน (FlatPark):</strong> ต้องการอัปเดตอัตโนมัติผ่าน Flatpak หรือไม่? ติดตั้ง<a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">แพ็กเกจ FlatPark</a> ที่ผู้พัฒนารับรองแล้ว (ใช้ไฟล์ <code>.deb</code> ทางการโดยไม่ดัดแปลง พร้อมเชื่อมโยงไฟล์ <code>.opub</code>):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi และ ARM Linux:</strong> เปิด <a href=\"https://openpublisher.app\">openpublisher.app</a> ใน Chromium แล้วคลิก <strong>ติดตั้ง</strong> ที่แถบที่อยู่เพื่อใช้งานแบบแอปเดสก์ท็อปที่เร่งความเร็วด้วยฮาร์ดแวร์ หรือโฮสต์ใช้งานออฟไลน์ด้วย <code>git clone https://github.com/rmellis/open-publisher.git</code> และ <code>python3 -m http.server 8080</code>",
   "dl.bsd_title": "OpenPublisher สำหรับ FreeBSD",
   "dl.bsd_sub": "แพ็กเกจเนทีฟสำหรับ FreeBSD 13, 14 และ 15 (amd64) · ไม่มีภาระจาก Linuxulator",
   "dl.bsd_badge": "พอร์ตเนทีฟ",

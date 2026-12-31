@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "Samorozbalovací POSIX shell balíček s registrací do plochy",
   "dl.lin_p5_pill": "POSIX Shell",
   "dl.lin_note_html": "<strong>Integrace s linuxovým prostředím:</strong> Obsahuje písmo Noto Color Emoji (zabraňuje zobrazování prázdných čtverečků místo emoji) a registruje MIME typ <code>application/x-openpublisher</code> v databázi XDG.",
+  "dl.lin_flatpark_html": "<strong>Komunitní repozitář Flatpak (FlatPark):</strong> Preferujete spravované aktualizace přes Flatpak? Nainstalujte vývojářem schválený <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">balíček FlatPark</a> (obsahuje náš oficiální <code>.deb</code> beze změn a registruje soubory <code>.opub</code>):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi a ARM Linux:</strong> Otevřete <a href=\"https://openpublisher.app\">openpublisher.app</a> v prohlížeči Chromium a klikněte na <strong>Instalovat</strong> v adresním řádku pro rychlou hardwarově akcelerovanou aplikaci, nebo ji spusťte lokálně offline pomocí <code>git clone https://github.com/rmellis/open-publisher.git</code> a <code>python3 -m http.server 8080</code>.",
   "dl.bsd_title": "OpenPublisher pro FreeBSD",
   "dl.bsd_sub": "Nativní balíček pro FreeBSD 13, 14 a 15 (amd64) · Nulová režie Linuxulatoru.",
   "dl.bsd_badge": "Nativní port",

@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "Självuppackande POSIX-skalpaket med skrivbordsregistrering",
   "dl.lin_p5_pill": "POSIX-skal",
   "dl.lin_note_html": "<strong>Skrivbordsintegration för Linux:</strong> Levereras med teckensnittet Noto Color Emoji (förhindrar rutor för saknade tecken) och registrerar MIME-typen <code>application/x-openpublisher</code> i XDG-skrivbordsdatabasen.",
+  "dl.lin_flatpark_html": "<strong>Community Flatpak-repo (FlatPark):</strong> Föredrar du hanterade uppdateringar via Flatpak? Installera det utvecklargodkända <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">FlatPark-paketet</a> (paketerar vår officiella <code>.deb</code> oförändrad med <code>.opub</code>-filkoppling):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi &amp; ARM Linux:</strong> Öppna <a href=\"https://openpublisher.app\">openpublisher.app</a> i Chromium och klicka på <strong>Installera</strong> i adressfältet för en snabb hårdvaruaccelererad skrivbordsapp, eller kör lokalt offline med <code>git clone https://github.com/rmellis/open-publisher.git</code> och <code>python3 -m http.server 8080</code>.",
   "dl.bsd_title": "OpenPublisher för FreeBSD",
   "dl.bsd_sub": "Inbyggt paket för FreeBSD 13, 14 & 15 (amd64) · Ingen Linuxulator-belastning.",
   "dl.bsd_badge": "Inbyggd port",

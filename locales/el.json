@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "Αυτο-αποσυμπιεζόμενο πακέτο POSIX shell με καταχώριση στην επιφάνεια εργασίας",
   "dl.lin_p5_pill": "POSIX Shell",
   "dl.lin_note_html": "<strong>Ενσωμάτωση επιφάνειας εργασίας Linux:</strong> Περιλαμβάνει τη γραμματοσειρά Noto Color Emoji (αποτρέπει τα κενά τετράγωνα από χαρακτήρες που λείπουν) και καταχωρίζει τον τύπο MIME <code>application/x-openpublisher</code> στη βάση δεδομένων επιφάνειας εργασίας XDG.",
+  "dl.lin_flatpark_html": "<strong>Αποθετήριο Flatpak κοινότητας (FlatPark):</strong> Προτιμάτε διαχειριζόμενες ενημερώσεις μέσω Flatpak; Εγκαταστήστε το εγκεκριμένο από τον δημιουργό <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">πακέτο FlatPark</a> (χρησιμοποιεί το επίσημο <code>.deb</code> μας αυτούσιο με συσχέτιση αρχείων <code>.opub</code>):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi &amp; ARM Linux:</strong> Ανοίξτε το <a href=\"https://openpublisher.app\">openpublisher.app</a> στο Chromium και πατήστε <strong>Εγκατάσταση</strong> στη γραμμή διευθύνσεων για μια γρήγορη εφαρμογή επιφάνειας εργασίας με επιτάχυνση υλικού, ή φιλοξενήστε το τοπικά εκτός σύνδεσης με <code>git clone https://github.com/rmellis/open-publisher.git</code> και <code>python3 -m http.server 8080</code>.",
   "dl.bsd_title": "OpenPublisher για FreeBSD",
   "dl.bsd_sub": "Εγγενές πακέτο για FreeBSD 13, 14 και 15 (amd64) · Μηδενική επιβάρυνση Linuxulator.",
   "dl.bsd_badge": "Εγγενής μεταφορά",

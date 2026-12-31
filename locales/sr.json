@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "Samoraspakujući POSIX shell paket sa registracijom na radnoj površini",
   "dl.lin_p5_pill": "POSIX Shell",
   "dl.lin_note_html": "<strong>Linux integracija sa radnom površinom:</strong> Uključuje font Noto Color Emoji (sprečava prazne kvadrate za znakove koji nedostaju) i registruje MIME tip <code>application/x-openpublisher</code> u XDG bazi podataka.",
+  "dl.lin_flatpark_html": "<strong>Zajednički Flatpak repozitorijum (FlatPark):</strong> Više volite upravljana ažuriranja preko Flatpak-a? Instalirajte <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">FlatPark paket</a> koji je odobrio autor (sadrži naš zvanični <code>.deb</code> bez izmena sa pridruživanjem <code>.opub</code> fajlova):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi i ARM Linux:</strong> Otvorite <a href=\"https://openpublisher.app\">openpublisher.app</a> u Chromium-u i kliknite <strong>Instaliraj</strong> u adresnoj traci za brzu desktop aplikaciju sa hardverskim ubrzanjem, ili pokrenite lokalno oflajn pomoću <code>git clone https://github.com/rmellis/open-publisher.git</code> i <code>python3 -m http.server 8080</code>.",
   "dl.bsd_title": "OpenPublisher za FreeBSD",
   "dl.bsd_sub": "Nativni paket za FreeBSD 13, 14 i 15 (amd64) · Bez opterećenja Linuxulatora.",
   "dl.bsd_badge": "Nativni port",

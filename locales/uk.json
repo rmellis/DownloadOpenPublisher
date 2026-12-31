@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "Саморозпаковуваний POSIX-скрипт із реєстрацією в робочому середовищі",
   "dl.lin_p5_pill": "POSIX Shell",
   "dl.lin_note_html": "<strong>Інтеграція з Linux:</strong> Постачається зі шрифтом Noto Color Emoji (запобігає появі порожніх квадратів замість емодзі) та реєструє MIME-тип <code>application/x-openpublisher</code> у базі робочого столу XDG.",
+  "dl.lin_flatpark_html": "<strong>Спільнотний репозиторій Flatpak (FlatPark):</strong> Бажаєте керовані оновлення через Flatpak? Встановіть схвалений розробником <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">пакунок FlatPark</a> (використовує наш офіційний <code>.deb</code> без змін із прив'язкою файлів <code>.opub</code>):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi та ARM Linux:</strong> Відкрийте <a href=\"https://openpublisher.app\">openpublisher.app</a> у Chromium і натисніть <strong>Встановити</strong> в адресному рядку для швидкої настільної програми з апаратним прискоренням або розгорніть офлайн локально командами <code>git clone https://github.com/rmellis/open-publisher.git</code> та <code>python3 -m http.server 8080</code>.",
   "dl.bsd_title": "OpenPublisher для FreeBSD",
   "dl.bsd_sub": "Нативний пакунок для FreeBSD 13, 14 і 15 (amd64) · Без накладних витрат Linuxulator.",
   "dl.bsd_badge": "Нативний порт",

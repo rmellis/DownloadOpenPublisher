@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "កញ្ចប់ POSIX shell ពន្លាដោយខ្លួនឯងជាមួយការចុះឈ្មោះលើផ្ទៃតុ",
   "dl.lin_p5_pill": "POSIX Shell",
   "dl.lin_note_html": "<strong>ការរួមបញ្ចូលផ្ទៃតុ Linux៖</strong> ភ្ជាប់មកជាមួយពុម្ពអក្សរ Noto Color Emoji (ការពារប្រអប់បាត់តួអក្សរ) និងចុះឈ្មោះប្រភេទ MIME <code>application/x-openpublisher</code> ក្នុងមូលដ្ឋានទិន្នន័យផ្ទៃតុ XDG។",
+  "dl.lin_flatpark_html": "<strong>ឃ្លាំង Flatpak សហគមន៍ (FlatPark):</strong> ចង់បានការអាប់ដេតគ្រប់គ្រងតាម Flatpak ទេ? ដំឡើង<a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">កញ្ចប់ FlatPark</a> ដែលអនុម័តដោយអ្នកអភិវឌ្ឍន៍ (ប្រើឯកសារ <code>.deb</code> ផ្លូវការដោយមិនកែប្រែ ព្រមទាំងភ្ជាប់ឯកសារ <code>.opub</code>):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi និង ARM Linux:</strong> បើក <a href=\"https://openpublisher.app\">openpublisher.app</a> ក្នុង Chromium ហើយចុច <strong>Install</strong> លើរបារអាសយដ្ឋានដើម្បីប្រើជាកម្មវិធីលើកុំព្យូទ័រយ៉ាងលឿន ឬបង្ហោះប្រើក្រៅបណ្ដាញដោយប្រើ <code>git clone https://github.com/rmellis/open-publisher.git</code> និង <code>python3 -m http.server 8080</code>។",
   "dl.bsd_title": "OpenPublisher សម្រាប់ FreeBSD",
   "dl.bsd_sub": "កញ្ចប់ផ្ទាល់សម្រាប់ FreeBSD 13, 14 និង 15 (amd64) · គ្មានបន្ទុក Linuxulator។",
   "dl.bsd_badge": "ផតផ្ទាល់",

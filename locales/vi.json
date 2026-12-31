@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "Gói POSIX shell tự giải nén kèm đăng ký ứng dụng màn hình nền",
   "dl.lin_p5_pill": "POSIX Shell",
   "dl.lin_note_html": "<strong>Tích hợp màn hình nền Linux:</strong> Đóng gói kèm phông chữ Noto Color Emoji (tránh lỗi ô vuông thiếu ký tự) và đăng ký kiểu MIME <code>application/x-openpublisher</code> vào cơ sở dữ liệu XDG.",
+  "dl.lin_flatpark_html": "<strong>Kho Flatpak cộng đồng (FlatPark):</strong> Bạn muốn quản lý cập nhật qua Flatpak? Hãy cài đặt <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">gói FlatPark</a> được nhà phát triển chấp thuận (đóng gói nguyên bản tệp <code>.deb</code> chính thức kèm liên kết tệp <code>.opub</code>):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi &amp; ARM Linux:</strong> Mở <a href=\"https://openpublisher.app\">openpublisher.app</a> trong Chromium và nhấp <strong>Cài đặt</strong> trên thanh địa chỉ để dùng như ứng dụng máy tính có tăng tốc phần cứng, hoặc tự lưu trữ ngoại tuyến bằng <code>git clone https://github.com/rmellis/open-publisher.git</code> và <code>python3 -m http.server 8080</code>.",
   "dl.bsd_title": "OpenPublisher cho FreeBSD",
   "dl.bsd_sub": "Gói cài đặt gốc cho FreeBSD 13, 14 & 15 (amd64) · Không tốn tài nguyên Linuxulator.",
   "dl.bsd_badge": "Bản port gốc",

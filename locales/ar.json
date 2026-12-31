@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "حزمة شِل POSIX ذاتية الاستخراج مع التسجيل في سطح المكتب",
   "dl.lin_p5_pill": "POSIX Shell",
   "dl.lin_note_html": "<strong>تكامل سطح مكتب Linux:</strong> يأتي مرفقا بخط Noto Color Emoji (لمنع مربعات الرموز المفقودة) ويسجّل نوع MIME <code>application/x-openpublisher</code> في قاعدة بيانات سطح مكتب XDG.",
+  "dl.lin_flatpark_html": "<strong>مستودع Flatpak المجتمعي (FlatPark):</strong> هل تفضل التحديثات المُدارة عبر Flatpak؟ ثبّت <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">حزمة FlatPark</a> المعتمدة من المطوّر (تغلف حزمة <code>.deb</code> الرسمية دون تعديل مع ربط ملفات <code>.opub</code>):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi و Linux ARM:</strong> افتح <a href=\"https://openpublisher.app\">openpublisher.app</a> في Chromium وانقر على <strong>تثبيت</strong> في شريط العنوان للحصول على تطبيق سطح مكتب سريع مدعوم بتسريع العتاد، أو استضفه محلياً دون اتصال عبر <code>git clone https://github.com/rmellis/open-publisher.git</code> ثم <code>python3 -m http.server 8080</code>.",
   "dl.bsd_title": "OpenPublisher لنظام FreeBSD",
   "dl.bsd_sub": "حزمة أصيلة لأنظمة FreeBSD 13 و14 و15 (amd64) · دون أي عبء من Linuxulator.",
   "dl.bsd_badge": "منفذ أصيل",

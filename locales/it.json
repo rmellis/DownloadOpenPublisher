@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "Pacchetto shell POSIX autoestraente con registrazione desktop",
   "dl.lin_p5_pill": "Shell POSIX",
   "dl.lin_note_html": "<strong>Integrazione desktop su Linux:</strong> include il font Noto Color Emoji (evita riquadri al posto dei glifi mancanti) e registra il tipo MIME <code>application/x-openpublisher</code> nel database XDG del desktop.",
+  "dl.lin_flatpark_html": "<strong>Repository Flatpak della community (FlatPark):</strong> Preferisci aggiornamenti gestiti tramite Flatpak? Installa il <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">pacchetto FlatPark</a> approvato dallo sviluppatore (include il nostro <code>.deb</code> ufficiale invariato con associazione dei file <code>.opub</code>):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi e Linux ARM:</strong> Apri <a href=\"https://openpublisher.app\">openpublisher.app</a> in Chromium e fai clic su <strong>Installa</strong> nella barra degli indirizzi per un'app desktop veloce con accelerazione hardware, oppure ospitalo offline in locale con <code>git clone https://github.com/rmellis/open-publisher.git</code> e <code>python3 -m http.server 8080</code>.",
   "dl.bsd_title": "OpenPublisher per FreeBSD",
   "dl.bsd_sub": "Pacchetto nativo per FreeBSD 13, 14 e 15 (amd64) · Zero sovraccarico Linuxulator.",
   "dl.bsd_badge": "Port nativo",

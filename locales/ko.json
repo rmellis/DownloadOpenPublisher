@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "데스크톱 등록을 포함한 자동 압축 해제 POSIX 셸 번들",
   "dl.lin_p5_pill": "POSIX 셸",
   "dl.lin_note_html": "<strong>Linux 데스크톱 통합:</strong> 글자 깨짐(두부 현상)을 방지하는 Noto Color Emoji 글꼴이 포함되어 있으며, XDG 데스크톱 데이터베이스에 MIME 유형 <code>application/x-openpublisher</code>를 등록합니다.",
+  "dl.lin_flatpark_html": "<strong>커뮤니티 Flatpak 저장소(FlatPark):</strong> Flatpak으로 간편하게 업데이트를 관리하고 싶다면 개발자 승인을 받은 <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">FlatPark 패키지</a>를 설치하세요(공식 <code>.deb</code> 패키지를 수정 없이 포함하며 <code>.opub</code> 파일 연결을 지원합니다):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi 및 ARM Linux:</strong> Chromium에서 <a href=\"https://openpublisher.app\">openpublisher.app</a>에 접속해 주소 표시줄의 <strong>설치</strong>를 클릭하면 하드웨어 가속 데스크톱 앱으로 바로 사용할 수 있으며, <code>git clone https://github.com/rmellis/open-publisher.git</code> 및 <code>python3 -m http.server 8080</code> 명령으로 오프라인 자체 호스팅도 가능합니다.",
   "dl.bsd_title": "FreeBSD용 OpenPublisher",
   "dl.bsd_sub": "FreeBSD 13, 14 및 15 (amd64)용 네이티브 패키지 · Linuxulator 오버헤드 없음.",
   "dl.bsd_badge": "네이티브 포트",

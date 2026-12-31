@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "Arhivă POSIX shell cu auto-extragere și înregistrare în desktop",
   "dl.lin_p5_pill": "POSIX Shell",
   "dl.lin_note_html": "<strong>Integrare desktop Linux:</strong> Include fontul Noto Color Emoji (previne pătratele goale pentru caractere lipsă) și înregistrează tipul MIME <code>application/x-openpublisher</code> în baza de date desktop XDG.",
+  "dl.lin_flatpark_html": "<strong>Depozit Flatpak comunitar (FlatPark):</strong> Preferi actualizări gestionate prin Flatpak? Instalează <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">pachetul FlatPark</a> aprobat de dezvoltator (împachetează fișierul nostru oficial <code>.deb</code> nemodificat, cu asociere pentru fișiere <code>.opub</code>):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi și ARM Linux:</strong> Deschide <a href=\"https://openpublisher.app\">openpublisher.app</a> în Chromium și apasă <strong>Instalare</strong> în bara de adrese pentru o aplicație desktop rapidă cu accelerare hardware, sau găzduiește local offline cu <code>git clone https://github.com/rmellis/open-publisher.git</code> și <code>python3 -m http.server 8080</code>.",
   "dl.bsd_title": "OpenPublisher pentru FreeBSD",
   "dl.bsd_sub": "Pachet nativ pentru FreeBSD 13, 14 și 15 (amd64) · Zero suprasarcină Linuxulator.",
   "dl.bsd_badge": "Port nativ",

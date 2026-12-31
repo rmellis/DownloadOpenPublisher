@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "带桌面环境注册功能的自解压 POSIX shell 安装包",
   "dl.lin_p5_pill": "POSIX Shell",
   "dl.lin_note_html": "<strong>Linux 桌面集成：</strong> 内置 Noto Color Emoji 字体（防止缺字豆腐块），并在 XDG 桌面数据库中注册 <code>application/x-openpublisher</code> MIME 类型。",
+  "dl.lin_flatpark_html": "<strong>社区 Flatpak 仓库 (FlatPark)：</strong>更喜欢通过 Flatpak 管理更新？可安装经开发者认可的 <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">FlatPark 软件包</a>（原样封装官方 <code>.deb</code> 并注册 <code>.opub</code> 文件关联）：",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi 与 ARM Linux：</strong>在 Chromium 中打开 <a href=\"https://openpublisher.app\">openpublisher.app</a>，点击地址栏中的<strong>安装</strong>即可获得硬件加速桌面应用；也可使用 <code>git clone https://github.com/rmellis/open-publisher.git</code> 和 <code>python3 -m http.server 8080</code> 本地离线自托管。",
   "dl.bsd_title": "FreeBSD 版 OpenPublisher",
   "dl.bsd_sub": "适用于 FreeBSD 13、14 与 15 (amd64) 的原生软件包 · 零 Linuxulator 开销。",
   "dl.bsd_badge": "原生移植版",

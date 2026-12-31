@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "Zelfuitpakkend POSIX-shellpakket met bureaubladregistratie",
   "dl.lin_p5_pill": "POSIX-shell",
   "dl.lin_note_html": "<strong>Linux-bureaubladintegratie:</strong> Geleverd met het lettertype Noto Color Emoji (voorkomt ontbrekende tekens/blokjes) en registreert het MIME-type <code>application/x-openpublisher</code> in de XDG-bureaubladdatabase.",
+  "dl.lin_flatpark_html": "<strong>Community Flatpak-repo (FlatPark):</strong> Liever beheerde updates via Flatpak? Installeer het door de ontwikkelaar goedgekeurde <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">FlatPark-pakket</a> (verpakt onze officiële <code>.deb</code> ongewijzigd inclusief <code>.opub</code>-bestandskoppeling):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi &amp; ARM Linux:</strong> Open <a href=\"https://openpublisher.app\">openpublisher.app</a> in Chromium en klik op <strong>Installeren</strong> in de adresbalk voor een snelle hardwareversnelde desktop-app, of host lokaal offline met <code>git clone https://github.com/rmellis/open-publisher.git</code> en <code>python3 -m http.server 8080</code>.",
   "dl.bsd_title": "OpenPublisher voor FreeBSD",
   "dl.bsd_sub": "Native pakket voor FreeBSD 13, 14 en 15 (amd64) · Geen Linuxulator-overhead.",
   "dl.bsd_badge": "Native port",

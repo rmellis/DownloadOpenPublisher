@@ -165,6 +165,8 @@
   "dl.lin_p5_d": "डेस्कटॉप पंजीकरण के साथ स्व-निष्कर्षित POSIX शेल बंडल",
   "dl.lin_p5_pill": "POSIX शेल",
   "dl.lin_note_html": "<strong>Linux डेस्कटॉप एकीकरण:</strong> Noto Color Emoji फ़ॉन्ट के साथ बंडल किया गया है (गायब ग्लिफ़ बॉक्स से बचाता है) और XDG डेस्कटॉप डेटाबेस में MIME प्रकार <code>application/x-openpublisher</code> पंजीकृत करता है।",
+  "dl.lin_flatpark_html": "<strong>कम्युनिटी Flatpak रिपॉजिटरी (FlatPark):</strong> क्या आप Flatpak के जरिए मैनेज्ड अपडेट पसंद करते हैं? डेवलपर द्वारा स्वीकृत <a href=\"https://flatpark.org/apps/org.openpublisher.OpenPublisher/\" target=\"_blank\" rel=\"noopener noreferrer\">FlatPark पैकेज</a> इंस्टॉल करें (यह हमारे आधिकारिक <code>.deb</code> को बिना बदलाव और <code>.opub</code> फाइल एसोसिएशन के साथ पैक करता है):",
+  "dl.lin_rpi_html": "<strong>Raspberry Pi और ARM Linux:</strong> Chromium में <a href=\"https://openpublisher.app\">openpublisher.app</a> खोलें और तेज हार्डवेयर-एक्सेलरेटेड डेस्कटॉप ऐप के लिए एड्रेस बार में <strong>Install</strong> पर क्लिक करें, या <code>git clone https://github.com/rmellis/open-publisher.git</code> और <code>python3 -m http.server 8080</code> से ऑफलाइन सेल्फ-होस्ट करें।",
   "dl.bsd_title": "FreeBSD के लिए OpenPublisher",
   "dl.bsd_sub": "FreeBSD 13, 14 और 15 (amd64) के लिए नेटिव पैकेज · शून्य Linuxulator ओवरहेड।",
   "dl.bsd_badge": "नेटिव पोर्ट",
