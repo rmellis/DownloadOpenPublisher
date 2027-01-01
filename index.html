@@ -47,11 +47,13 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "SoftwareApplication",
+          "@type": ["WebApplication", "SoftwareApplication"],
           "name": "OpenPublisher",
-          "url": "https://get.openpublisher.app/",
+          "alternateName": "Open Publisher",
+          "url": "https://openpublisher.app/",
           "installUrl": "https://openpublisher.app/",
           "downloadUrl": "https://get.openpublisher.app/#downloads",
+          "browserRequirements": "Requires a modern web browser (Chrome, Edge, Firefox, Safari). No install or account needed.",
           "softwareHelp": "https://kb.openpublisher.app/",
           "softwareVersion": "5",
           "operatingSystem": "Web Browser, Windows XP, Windows 10/11, macOS 10.15 - 26 Tahoe+ (Apple Silicon & Intel), Linux (GLIBC 2.28+), FreeBSD 13-15",
@@ -112,7 +114,7 @@
               "name": "Can OpenPublisher open Microsoft Publisher (.pub) and legacy .doc files?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Because Microsoft's proprietary binary .pub and legacy Word 97-2003 .doc formats have no browser-native parser, OpenPublisher offers an optional open-source conversion server that processes files strictly in RAM and deletes them the instant the editable result is returned, enhanced with custom sidecars for Publisher shapes, arrows, and tables. Organizations and privacy-focused users can also self-host the open-source converter locally."
+                "text": "Yes. OpenPublisher opens and edits Microsoft Publisher (.pub and .pubx, 1995-2021) and legacy Word 97-2003 (.doc) files directly in your browser or desktop app via an open-source, RAM-only conversion server that deletes files the instant the editable result is returned, enhanced with custom sidecars for Publisher shapes, arrows, tables, and 1995-1998 layouts. Organizations and privacy-focused users can also self-host the open-source converter locally."
               }
             },
             {
